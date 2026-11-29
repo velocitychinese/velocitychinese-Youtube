@@ -9631,7 +9631,28 @@
       "transliteration": "Xià yí jié kè jǐ diǎn kāishǐ",
       "category": "School",
       "generated_at": "2026-11-29T02:58:58.098062"
+    },
+    {
+      "english": "How much is this, please?",
+      "chinese": "这个多少钱？",
+      "transliteration": "Zhè gè duō shǎo qián?",
+      "category": "Numbers",
+      "generated_at": "2026-11-29T11:51:08.915056"
+    },
+    {
+      "english": "I need two tickets.",
+      "chinese": "我想要两张票。",
+      "transliteration": "Wǒ xiǎng yào liǎng zhāng piào.",
+      "category": "Numbers",
+      "generated_at": "2026-11-29T11:51:08.915072"
+    },
+    {
+      "english": "Give me one more, please.",
+      "chinese": "再给我一个。",
+      "transliteration": "Zài gěi wǒ yí gè.",
+      "category": "Numbers",
+      "generated_at": "2026-11-29T11:51:08.915074"
     }
   ],
-  "last_updated": "2026-11-29T02:58:58.098064"
+  "last_updated": "2026-11-29T11:51:08.915077"
 }
