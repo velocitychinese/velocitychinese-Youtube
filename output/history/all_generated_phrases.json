@@ -9652,7 +9652,28 @@
       "transliteration": "Zài gěi wǒ yí gè.",
       "category": "Numbers",
       "generated_at": "2026-11-29T11:51:08.915074"
+    },
+    {
+      "english": "Looks like it's going to rain.",
+      "chinese": "看起来要下雨了。",
+      "transliteration": "Kàn qǐ lái yào xià yǔ le",
+      "category": "Weather",
+      "generated_at": "2026-11-29T17:46:09.269520"
+    },
+    {
+      "english": "It's cloudy, might clear up soon.",
+      "chinese": "阴着呢，应该一会儿就好。",
+      "transliteration": "Yīn zhe ne, yīng gāi yī huì ér jiù hǎo",
+      "category": "Weather",
+      "generated_at": "2026-11-29T17:46:09.269531"
+    },
+    {
+      "english": "The wind is pretty strong today.",
+      "chinese": "今天风挺大的。",
+      "transliteration": "Jīn tiān fēng tǐng dà de",
+      "category": "Weather",
+      "generated_at": "2026-11-29T17:46:09.269533"
     }
   ],
-  "last_updated": "2026-11-29T11:51:08.915077"
+  "last_updated": "2026-11-29T17:46:09.269535"
 }
