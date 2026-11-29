@@ -9610,7 +9610,28 @@
       "transliteration": "Nǐ bǎ tā fā dào wǒ yóuxiāng ba.",
       "category": "Work",
       "generated_at": "2026-11-28T17:30:53.892569"
+    },
+    {
+      "english": "I’m late again, sorry.",
+      "chinese": "我又迟到了，对不起。",
+      "transliteration": "Wǒ yòu chídào le, duìbuqǐ",
+      "category": "School",
+      "generated_at": "2026-11-29T02:58:58.098049"
+    },
+    {
+      "english": "Can I go to the restroom?",
+      "chinese": "我可以去洗手间吗？",
+      "transliteration": "Wǒ kěyǐ qù xǐshǒujiān ma",
+      "category": "School",
+      "generated_at": "2026-11-29T02:58:58.098060"
+    },
+    {
+      "english": "What time is the next class?",
+      "chinese": "下一节课几点开始？",
+      "transliteration": "Xià yí jié kè jǐ diǎn kāishǐ",
+      "category": "School",
+      "generated_at": "2026-11-29T02:58:58.098062"
     }
   ],
-  "last_updated": "2026-11-28T17:30:53.892571"
+  "last_updated": "2026-11-29T02:58:58.098064"
 }
