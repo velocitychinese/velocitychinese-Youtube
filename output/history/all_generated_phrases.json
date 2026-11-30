@@ -9673,7 +9673,28 @@
       "transliteration": "Jīn tiān fēng tǐng dà de",
       "category": "Weather",
       "generated_at": "2026-11-29T17:46:09.269533"
+    },
+    {
+      "english": "Let’s make a plan for later, ok?",
+      "chinese": "我们晚点怎么安排一下，行吗？",
+      "transliteration": "Wǒmen wǎndiǎn zěnme ānpái yíxià, xíng ma?",
+      "category": "Making Plans",
+      "generated_at": "2026-11-30T03:19:47.617670"
+    },
+    {
+      "english": "We should plan our weekend, tonight.",
+      "chinese": "今晚把周末计划好吧。",
+      "transliteration": "Jīnwǎn bǎ zhōumò jìhuà hǎo ba.",
+      "category": "Making Plans",
+      "generated_at": "2026-11-30T03:19:47.617686"
+    },
+    {
+      "english": "I’ll map out a route, you decide.",
+      "chinese": "我先把路线想好, 你决定。",
+      "transliteration": "Wǒ xiān bǎ lùxiàn xiǎng hǎo, nǐ juédìng.",
+      "category": "Making Plans",
+      "generated_at": "2026-11-30T03:19:47.617688"
     }
   ],
-  "last_updated": "2026-11-29T17:46:09.269535"
+  "last_updated": "2026-11-30T03:19:47.617690"
 }
