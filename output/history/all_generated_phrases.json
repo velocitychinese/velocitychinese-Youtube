@@ -9694,7 +9694,28 @@
       "transliteration": "Wǒ xiān bǎ lùxiàn xiǎng hǎo, nǐ juédìng.",
       "category": "Making Plans",
       "generated_at": "2026-11-30T03:19:47.617688"
+    },
+    {
+      "english": "I’m happy for you, really.",
+      "chinese": "我真替你高兴。",
+      "transliteration": "Wǒ zhēn tì nǐ gāoxìng.",
+      "category": "Emotions",
+      "generated_at": "2026-11-30T13:28:47.642009"
+    },
+    {
+      "english": "That makes me feel proud.",
+      "chinese": "这让我挺自豪的。",
+      "transliteration": "Zhè ràng wǒ tǐng zìháo de.",
+      "category": "Emotions",
+      "generated_at": "2026-11-30T13:28:47.642024"
+    },
+    {
+      "english": "I feel relieved now.",
+      "chinese": "我终于放心了。",
+      "transliteration": "Wǒ zhōngyú fàngxīn le.",
+      "category": "Emotions",
+      "generated_at": "2026-11-30T13:28:47.642026"
     }
   ],
-  "last_updated": "2026-11-30T03:19:47.617690"
+  "last_updated": "2026-11-30T13:28:47.642028"
 }
