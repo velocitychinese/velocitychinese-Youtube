@@ -9715,7 +9715,28 @@
       "transliteration": "Wǒ zhōngyú fàngxīn le.",
       "category": "Emotions",
       "generated_at": "2026-11-30T13:28:47.642026"
+    },
+    {
+      "english": "Hey, are you busy right now?",
+      "chinese": "嗨，你现在忙吗？",
+      "transliteration": "Hāi, nǐ xiànzài máng ma?",
+      "category": "Friends",
+      "generated_at": "2026-11-30T22:29:37.942727"
+    },
+    {
+      "english": "I just got home, how about you?",
+      "chinese": "我刚到家, 你呢？",
+      "transliteration": "Wǒ gāng dào jiā, nǐ ne?",
+      "category": "Friends",
+      "generated_at": "2026-11-30T22:29:37.942738"
+    },
+    {
+      "english": "Let’s grab some food later.",
+      "chinese": "等会儿一起吃点东西吧。",
+      "transliteration": "Děng huìr yì qǐ chī diǎn dōngxi ba.",
+      "category": "Friends",
+      "generated_at": "2026-11-30T22:29:37.942740"
     }
   ],
-  "last_updated": "2026-11-30T13:28:47.642028"
+  "last_updated": "2026-11-30T22:29:37.942741"
 }
