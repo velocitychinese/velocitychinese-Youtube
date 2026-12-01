@@ -9757,7 +9757,28 @@
       "transliteration": "Xiōng huái dà zhì， cóng xiǎo zuò qǐ。",
       "category": "Compliments",
       "generated_at": "2026-12-01T10:47:52.863740"
+    },
+    {
+      "english": "Hi, what do you recommend today?",
+      "chinese": "嗨，你今天推荐什么呀？",
+      "transliteration": "Hài, nǐ jīntiān tuījiàn shénme ya?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-01T20:57:59.663815"
+    },
+    {
+      "english": "Can I get a small latte?",
+      "chinese": "我想要一杯小拿铁，可以吗？",
+      "transliteration": "Wǒ xiǎng yào yì bēi xiǎo nái tiě, kěyǐ ma?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-01T20:57:59.663830"
+    },
+    {
+      "english": "Make it less sweet, please.",
+      "chinese": "少点甜味，拜托。",
+      "transliteration": "Shǎo diǎn tián wèi, bài tuō.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-01T20:57:59.663833"
     }
   ],
-  "last_updated": "2026-12-01T10:47:52.863742"
+  "last_updated": "2026-12-01T20:57:59.663835"
 }
