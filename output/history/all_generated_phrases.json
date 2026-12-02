@@ -9778,7 +9778,28 @@
       "transliteration": "Shǎo diǎn tián wèi, bài tuō.",
       "category": "Coffee Shop",
       "generated_at": "2026-12-01T20:57:59.663833"
+    },
+    {
+      "english": "Hi, how’s it going lately?",
+      "chinese": "嗨，最近怎么样？",
+      "transliteration": "Hāi, zuìjìn zěnmeyàng?",
+      "category": "Introductions",
+      "generated_at": "2026-12-02T06:52:15.040438"
+    },
+    {
+      "english": "Hey, long time no see.",
+      "chinese": "嘿，好久不见了。",
+      "transliteration": "Hēi, hǎojiǔ bú jiàn le.",
+      "category": "Introductions",
+      "generated_at": "2026-12-02T06:52:15.040450"
+    },
+    {
+      "english": "I’m glad to meet you.",
+      "chinese": "很高兴见到你。",
+      "transliteration": "Hěn gāoxìng jiàn dào nǐ.",
+      "category": "Introductions",
+      "generated_at": "2026-12-02T06:52:15.040452"
     }
   ],
-  "last_updated": "2026-12-01T20:57:59.663835"
+  "last_updated": "2026-12-02T06:52:15.040454"
 }
