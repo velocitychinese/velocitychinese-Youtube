@@ -9799,7 +9799,28 @@
       "transliteration": "Hěn gāoxìng jiàn dào nǐ.",
       "category": "Introductions",
       "generated_at": "2026-12-02T06:52:15.040452"
+    },
+    {
+      "english": "Help me, please!",
+      "chinese": "救命啊，快帮帮我！",
+      "transliteration": "Jiùmìng a, kuài bāng bāng wǒ",
+      "category": "Emergency",
+      "generated_at": "2026-12-02T17:23:41.055687"
+    },
+    {
+      "english": "Call the police right now.",
+      "chinese": "马上报警，快点！",
+      "transliteration": "Mǎshàng bào jǐng, kuài diǎn",
+      "category": "Emergency",
+      "generated_at": "2026-12-02T17:23:41.055698"
+    },
+    {
+      "english": "I need an ambulance, please.",
+      "chinese": "我要叫救护车，麻烦了！",
+      "transliteration": "Wǒ yào jiào jiùhù chē, máfan le",
+      "category": "Emergency",
+      "generated_at": "2026-12-02T17:23:41.055700"
     }
   ],
-  "last_updated": "2026-12-02T06:52:15.040454"
+  "last_updated": "2026-12-02T17:23:41.055702"
 }
