@@ -9841,7 +9841,28 @@
       "transliteration": "Nǐ men yǒu sù cài ma?",
       "category": "Restaurant",
       "generated_at": "2026-12-03T02:05:25.932170"
+    },
+    {
+      "english": "Go straight ahead, then turn right.",
+      "chinese": "一直往前走，再右转。",
+      "transliteration": "Yì zhí wǎng qián zǒu, zài yòu zhuǎn.",
+      "category": "Directions",
+      "generated_at": "2026-12-03T11:29:33.670735"
+    },
+    {
+      "english": "Take the first left, it's close.",
+      "chinese": "往左拐第一个口子，很近。",
+      "transliteration": "Wǎng zuǒ zhuǎi dì yī gè kǒuzi, hěn jìn.",
+      "category": "Directions",
+      "generated_at": "2026-12-03T11:29:33.670752"
+    },
+    {
+      "english": "Walk two blocks, then stop.",
+      "chinese": "再走两条街, 就停下。",
+      "transliteration": "Zài zǒu liǎng tiáo jiē, jiù tíng xià.",
+      "category": "Directions",
+      "generated_at": "2026-12-03T11:29:33.670753"
     }
   ],
-  "last_updated": "2026-12-03T02:05:25.932172"
+  "last_updated": "2026-12-03T11:29:33.670755"
 }

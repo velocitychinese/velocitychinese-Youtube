@@ -2,7 +2,6 @@
   "date": null,
   "last_3_days": [],
   "recent_categories": [
-    "Confidence",
     "Strength",
     "Friendship",
     "Inspiration",
@@ -26,7 +25,8 @@
     "Coffee Shop",
     "Introductions",
     "Emergency",
-    "Restaurant"
+    "Restaurant",
+    "Directions"
   ],
-  "last_updated": "2026-12-03T02:05:17.128551"
+  "last_updated": "2026-12-03T11:29:24.156494"
 }
