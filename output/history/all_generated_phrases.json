@@ -9862,7 +9862,28 @@
       "transliteration": "Zài zǒu liǎng tiáo jiē, jiù tíng xià.",
       "category": "Directions",
       "generated_at": "2026-12-03T11:29:33.670753"
+    },
+    {
+      "english": "I don't feel well today.",
+      "chinese": "我今天不太舒服。",
+      "transliteration": "Wǒ jīntiān bú tài shūfu.",
+      "category": "Health",
+      "generated_at": "2026-12-03T21:30:07.031856"
+    },
+    {
+      "english": "Have you been sleeping okay?",
+      "chinese": "你最近睡得还好吗？",
+      "transliteration": "Nǐ zuìjìn shuì de hái hǎo ma?",
+      "category": "Health",
+      "generated_at": "2026-12-03T21:30:07.031868"
+    },
+    {
+      "english": "I think I'm coming down with something.",
+      "chinese": "我可能要感冒了。",
+      "transliteration": "Wǒ kěnéng yào gǎnmào le.",
+      "category": "Health",
+      "generated_at": "2026-12-03T21:30:07.031870"
     }
   ],
-  "last_updated": "2026-12-03T11:29:33.670755"
+  "last_updated": "2026-12-03T21:30:07.031872"
 }
