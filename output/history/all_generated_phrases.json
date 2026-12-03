@@ -9820,7 +9820,28 @@
       "transliteration": "Wǒ yào jiào jiùhù chē, máfan le",
       "category": "Emergency",
       "generated_at": "2026-12-02T17:23:41.055700"
+    },
+    {
+      "english": "I’ll have beef noodles, please.",
+      "chinese": "我要一碗牛肉面，谢谢。",
+      "transliteration": "Wǒ yào yì wǎn niú ròu miàn, xièxie.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-03T02:05:25.932155"
+    },
+    {
+      "english": "Is the menu in English?",
+      "chinese": "菜单有英文吗？",
+      "transliteration": "Cài dān yǒu yīng wén ma?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-03T02:05:25.932168"
+    },
+    {
+      "english": "Do you have vegetarian options?",
+      "chinese": "你们有素菜吗？",
+      "transliteration": "Nǐ men yǒu sù cài ma?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-03T02:05:25.932170"
     }
   ],
-  "last_updated": "2026-12-02T17:23:41.055702"
+  "last_updated": "2026-12-03T02:05:25.932172"
 }
