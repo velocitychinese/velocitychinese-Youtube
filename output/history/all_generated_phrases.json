@@ -9883,7 +9883,28 @@
       "transliteration": "Wǒ kěnéng yào gǎnmào le.",
       "category": "Health",
       "generated_at": "2026-12-03T21:30:07.031870"
+    },
+    {
+      "english": "Time flies, I didn’t notice.",
+      "chinese": "时间过得真快，我没注意到。",
+      "transliteration": "Shíjiān guò de zhēn kuài, wǒ méi zhùyì dào.",
+      "category": "Time",
+      "generated_at": "2026-12-04T04:10:57.812058"
+    },
+    {
+      "english": "It’s getting late, we should go.",
+      "chinese": "不早了，我们该走了。",
+      "transliteration": "Bù zǎo le, wǒmen gāi zǒu le.",
+      "category": "Time",
+      "generated_at": "2026-12-04T04:10:57.812075"
+    },
+    {
+      "english": "Wait a minute, okay?",
+      "chinese": "等一下，好吗？",
+      "transliteration": "Děng yíxià, hǎo ma?",
+      "category": "Time",
+      "generated_at": "2026-12-04T04:10:57.812076"
     }
   ],
-  "last_updated": "2026-12-03T21:30:07.031872"
+  "last_updated": "2026-12-04T04:10:57.812078"
 }
