@@ -9904,7 +9904,28 @@
       "transliteration": "Děng yíxià, hǎo ma?",
       "category": "Time",
       "generated_at": "2026-12-04T04:10:57.812076"
+    },
+    {
+      "english": "Where can I buy a subway card?",
+      "chinese": "地铁卡在哪里买呀？",
+      "transliteration": "Dì tiě kǎ zài nǎ lǐ mǎi ya",
+      "category": "Travel",
+      "generated_at": "2026-12-04T11:00:42.689861"
+    },
+    {
+      "english": "Is this the right stop for the museum?",
+      "chinese": "到博物馆是这一站吗？",
+      "transliteration": "Dào bówù guǎn shì zhè yì zhān ma",
+      "category": "Travel",
+      "generated_at": "2026-12-04T11:00:42.689873"
+    },
+    {
+      "english": "How much is a ticket to the center?",
+      "chinese": "去市中心要多少钱？",
+      "transliteration": "Qù shì zhōng xīn yào duō shao qián",
+      "category": "Travel",
+      "generated_at": "2026-12-04T11:00:42.689874"
     }
   ],
-  "last_updated": "2026-12-04T04:10:57.812078"
+  "last_updated": "2026-12-04T11:00:42.689876"
 }
