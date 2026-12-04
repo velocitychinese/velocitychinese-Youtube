@@ -9925,7 +9925,28 @@
       "transliteration": "Qù shì zhōng xīn yào duō shao qián",
       "category": "Travel",
       "generated_at": "2026-12-04T11:00:42.689874"
+    },
+    {
+      "english": "Sorry, that was my mistake.",
+      "chinese": "对不起，是我搞错了。",
+      "transliteration": "Duìbùqǐ, shì wǒ gǎocuò le",
+      "category": "Apologizing",
+      "generated_at": "2026-12-04T17:55:59.857044"
+    },
+    {
+      "english": "Sorry, I didn't mean it.",
+      "chinese": "对不起，我不是故意的。",
+      "transliteration": "Duìbùqǐ, wǒ bú shì gùyì de",
+      "category": "Apologizing",
+      "generated_at": "2026-12-04T17:55:59.857059"
+    },
+    {
+      "english": "Sorry, I said that too fast.",
+      "chinese": "对不起，我刚才说快了。",
+      "transliteration": "Duìbùqǐ, wǒ gāngcái shuō kuài le",
+      "category": "Apologizing",
+      "generated_at": "2026-12-04T17:55:59.857061"
     }
   ],
-  "last_updated": "2026-12-04T11:00:42.689876"
+  "last_updated": "2026-12-04T17:55:59.857063"
 }
