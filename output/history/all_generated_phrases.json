@@ -9946,7 +9946,28 @@
       "transliteration": "Duìbùqǐ, wǒ gāngcái shuō kuài le",
       "category": "Apologizing",
       "generated_at": "2026-12-04T17:55:59.857061"
+    },
+    {
+      "english": "Hi, how are you doing?",
+      "chinese": "嗨，你最近怎么样？",
+      "transliteration": "Hāi, nǐ zuìjìn zěnme yàng?",
+      "category": "Greetings",
+      "generated_at": "2026-12-05T03:33:26.976008"
+    },
+    {
+      "english": "Hey, what's up?",
+      "chinese": "嘿，最近忙什么呢？",
+      "transliteration": "Hēi, zuìjìn máng shénme ne?",
+      "category": "Greetings",
+      "generated_at": "2026-12-05T03:33:26.976022"
+    },
+    {
+      "english": "Good morning, how's your morning?",
+      "chinese": "早上好，今天起得怎么样？",
+      "transliteration": "Zǎoshang hǎo, jīntiān qǐ de zěnme yàng?",
+      "category": "Greetings",
+      "generated_at": "2026-12-05T03:33:26.976023"
     }
   ],
-  "last_updated": "2026-12-04T17:55:59.857063"
+  "last_updated": "2026-12-05T03:33:26.976025"
 }
