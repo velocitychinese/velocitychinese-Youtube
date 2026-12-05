@@ -9988,7 +9988,28 @@
       "transliteration": "Wǒ néng shì yíxià ma?",
       "category": "Shopping",
       "generated_at": "2026-12-05T11:51:10.478547"
+    },
+    {
+      "english": "Hi, how’s it going today?",
+      "chinese": "嗨，今天怎么样？",
+      "transliteration": "Hái, jīntiān zěnmeyàng?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-05T17:56:39.501587"
+    },
+    {
+      "english": "What are you up to today?",
+      "chinese": "你今天忙什么呢？",
+      "transliteration": "Nǐ jīntiān máng shénme ne?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-05T17:56:39.501604"
+    },
+    {
+      "english": "Long time no see!",
+      "chinese": "好久不见了！",
+      "transliteration": "Hǎojiǔ bù jiàn le!",
+      "category": "Small Talk",
+      "generated_at": "2026-12-05T17:56:39.501606"
     }
   ],
-  "last_updated": "2026-12-05T11:51:10.478548"
+  "last_updated": "2026-12-05T17:56:39.501608"
 }
