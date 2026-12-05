@@ -9967,7 +9967,28 @@
       "transliteration": "Zǎoshang hǎo, jīntiān qǐ de zěnme yàng?",
       "category": "Greetings",
       "generated_at": "2026-12-05T03:33:26.976023"
+    },
+    {
+      "english": "I want to buy this, please.",
+      "chinese": "我想买这个，可以吗？",
+      "transliteration": "Wǒ xiǎng mǎi zhège, kěyǐ ma?",
+      "category": "Shopping",
+      "generated_at": "2026-12-05T11:51:10.478530"
+    },
+    {
+      "english": "Do you have this in a smaller size?",
+      "chinese": "这个有小一点的吗？",
+      "transliteration": "Zhège yǒu xiǎo yìdiǎn de ma?",
+      "category": "Shopping",
+      "generated_at": "2026-12-05T11:51:10.478545"
+    },
+    {
+      "english": "Can I try it on?",
+      "chinese": "我能试一下吗？",
+      "transliteration": "Wǒ néng shì yíxià ma?",
+      "category": "Shopping",
+      "generated_at": "2026-12-05T11:51:10.478547"
     }
   ],
-  "last_updated": "2026-12-05T03:33:26.976025"
+  "last_updated": "2026-12-05T11:51:10.478548"
 }
