@@ -10051,7 +10051,28 @@
       "transliteration": "Wǒ men dào jiā le, dà jiā!",
       "category": "Family",
       "generated_at": "2026-12-06T11:47:44.393789"
+    },
+    {
+      "english": "We can talk tomorrow, alright?",
+      "chinese": "明天聊吧，可以吗？",
+      "transliteration": "Míng tiān liáo ba, kě yǐ ma",
+      "category": "Business",
+      "generated_at": "2026-12-06T17:51:29.525796"
+    },
+    {
+      "english": "I’m on my way now.",
+      "chinese": "我现在在路上。",
+      "transliteration": "Wǒ xiàn zài zài lù shàng",
+      "category": "Business",
+      "generated_at": "2026-12-06T17:51:29.525807"
+    },
+    {
+      "english": "Let’s finalize it today.",
+      "chinese": "今天把它定下来。",
+      "transliteration": "Jīn tiān bǎ tā dìng xià lái",
+      "category": "Business",
+      "generated_at": "2026-12-06T17:51:29.525809"
     }
   ],
-  "last_updated": "2026-12-06T11:47:44.393790"
+  "last_updated": "2026-12-06T17:51:29.525812"
 }
