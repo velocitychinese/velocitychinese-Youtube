@@ -10030,7 +10030,28 @@
       "transliteration": "Wǒ zhè bān háng bān shì bú shì yán wù le",
       "category": "Airport",
       "generated_at": "2026-12-06T03:09:44.428972"
+    },
+    {
+      "english": "Did you have dinner yet, mom?",
+      "chinese": "妈妈，你吃饭了吗？",
+      "transliteration": "Mā mā, nǐ chī fàn le ma?",
+      "category": "Family",
+      "generated_at": "2026-12-06T11:47:44.393773"
+    },
+    {
+      "english": "Dad, can you help me?",
+      "chinese": "爸爸，你能帮我吗？",
+      "transliteration": "Bà ba, nǐ néng bāng wǒ ma?",
+      "category": "Family",
+      "generated_at": "2026-12-06T11:47:44.393787"
+    },
+    {
+      "english": "We’re home now, everyone!",
+      "chinese": "我们到家了，大家！",
+      "transliteration": "Wǒ men dào jiā le, dà jiā!",
+      "category": "Family",
+      "generated_at": "2026-12-06T11:47:44.393789"
     }
   ],
-  "last_updated": "2026-12-06T03:09:44.428973"
+  "last_updated": "2026-12-06T11:47:44.393790"
 }
