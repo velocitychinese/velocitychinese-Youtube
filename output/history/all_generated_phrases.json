@@ -10009,7 +10009,28 @@
       "transliteration": "Hǎojiǔ bù jiàn le!",
       "category": "Small Talk",
       "generated_at": "2026-12-05T17:56:39.501606"
+    },
+    {
+      "english": "Where is the check-in counter, please?",
+      "chinese": "请问值机柜台在哪儿？",
+      "transliteration": "Qǐng wèn zhí jī guì tái zài nǎr",
+      "category": "Airport",
+      "generated_at": "2026-12-06T03:09:44.428957"
+    },
+    {
+      "english": "I need to check in for flight.",
+      "chinese": "我要办理登机手续。",
+      "transliteration": "Wǒ yào bān lǐ dēng jī shǒu xù",
+      "category": "Airport",
+      "generated_at": "2026-12-06T03:09:44.428971"
+    },
+    {
+      "english": "My flight is delayed, right?",
+      "chinese": "我这班航班是不是延误了？",
+      "transliteration": "Wǒ zhè bān háng bān shì bú shì yán wù le",
+      "category": "Airport",
+      "generated_at": "2026-12-06T03:09:44.428972"
     }
   ],
-  "last_updated": "2026-12-05T17:56:39.501608"
+  "last_updated": "2026-12-06T03:09:44.428973"
 }
