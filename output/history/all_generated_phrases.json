@@ -10114,7 +10114,28 @@
       "transliteration": "Wǒ qù chú fáng xiān dào bēi shuǐ",
       "category": "Daily Routine",
       "generated_at": "2026-12-07T13:11:43.385636"
+    },
+    {
+      "english": "I want something hot to eat, please.",
+      "chinese": "我想吃点热的。",
+      "transliteration": "Wǒ xiǎng chī diǎn rè de.",
+      "category": "Food",
+      "generated_at": "2026-12-07T22:49:13.030137"
+    },
+    {
+      "english": "Is this dish spicy, or not?",
+      "chinese": "这个菜辣不辣？",
+      "transliteration": "Zhège cài là bù là?",
+      "category": "Food",
+      "generated_at": "2026-12-07T22:49:13.030148"
+    },
+    {
+      "english": "Take it out for me, please.",
+      "chinese": "给我打包一下。",
+      "transliteration": "Gěi wǒ dǎ bāo yīxià.",
+      "category": "Food",
+      "generated_at": "2026-12-07T22:49:13.030150"
     }
   ],
-  "last_updated": "2026-12-07T13:11:43.385637"
+  "last_updated": "2026-12-07T22:49:13.030152"
 }
