@@ -10072,7 +10072,28 @@
       "transliteration": "Jīn tiān bǎ tā dìng xià lái",
       "category": "Business",
       "generated_at": "2026-12-06T17:51:29.525809"
+    },
+    {
+      "english": "I have a reservation, please.",
+      "chinese": "我有预订，麻烦了。",
+      "transliteration": "Wǒ yǒu yùdìng, máfan le.",
+      "category": "Hotel",
+      "generated_at": "2026-12-07T03:17:42.595108"
+    },
+    {
+      "english": "Do you have any rooms available?",
+      "chinese": "还有空房吗？",
+      "transliteration": "Hái yǒu kōngfáng ma?",
+      "category": "Hotel",
+      "generated_at": "2026-12-07T03:17:42.595120"
+    },
+    {
+      "english": "How much is a room per night?",
+      "chinese": "一晚多少钱？",
+      "transliteration": "Yì wǎn duōshao qián?",
+      "category": "Hotel",
+      "generated_at": "2026-12-07T03:17:42.595122"
     }
   ],
-  "last_updated": "2026-12-06T17:51:29.525812"
+  "last_updated": "2026-12-07T03:17:42.595124"
 }
