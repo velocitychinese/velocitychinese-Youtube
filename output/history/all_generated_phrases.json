@@ -10093,7 +10093,28 @@
       "transliteration": "Yì wǎn duōshao qián?",
       "category": "Hotel",
       "generated_at": "2026-12-07T03:17:42.595122"
+    },
+    {
+      "english": "I sit up slowly, then stretch.",
+      "chinese": "我慢慢起身，伸伸懒腰。",
+      "transliteration": "Wǒ màn màn qǐ shēn, shēn shen lǎng yāo",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-07T13:11:43.385622"
+    },
+    {
+      "english": "I open the curtains to get light.",
+      "chinese": "我把窗帘拉开透透光。",
+      "transliteration": "Wǒ bǎ chuāng lián lā kāi tòu tou guāng",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-07T13:11:43.385634"
+    },
+    {
+      "english": "I head to the kitchen for water.",
+      "chinese": "我去厨房先倒杯水。",
+      "transliteration": "Wǒ qù chú fáng xiān dào bēi shuǐ",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-07T13:11:43.385636"
     }
   ],
-  "last_updated": "2026-12-07T03:17:42.595124"
+  "last_updated": "2026-12-07T13:11:43.385637"
 }
