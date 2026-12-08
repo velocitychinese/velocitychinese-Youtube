@@ -10135,7 +10135,28 @@
       "transliteration": "Gěi wǒ dǎ bāo yīxià.",
       "category": "Food",
       "generated_at": "2026-12-07T22:49:13.030150"
+    },
+    {
+      "english": "Hi, can you take me downtown?",
+      "chinese": "你好，能去市中心吗？",
+      "transliteration": "Nǐ hǎo, néng qù shì zhōng xīn ma?",
+      "category": "Taxi",
+      "generated_at": "2026-12-08T07:33:25.952625"
+    },
+    {
+      "english": "Please stop here for me, okay?",
+      "chinese": "你在这儿停一下，好吗？",
+      "transliteration": "Nǐ zài zhèr tíng yí xià, hǎo ma?",
+      "category": "Taxi",
+      "generated_at": "2026-12-08T07:33:25.952640"
+    },
+    {
+      "english": "Where are you heading right now?",
+      "chinese": "你现在去哪儿？",
+      "transliteration": "Nǐ xiàn zài qù nǎ er?",
+      "category": "Taxi",
+      "generated_at": "2026-12-08T07:33:25.952641"
     }
   ],
-  "last_updated": "2026-12-07T22:49:13.030152"
+  "last_updated": "2026-12-08T07:33:25.952643"
 }
