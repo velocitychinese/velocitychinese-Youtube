@@ -10177,7 +10177,28 @@
       "transliteration": "Zhège yào jì xiàlái ma?",
       "category": "School",
       "generated_at": "2026-12-08T14:17:02.990465"
+    },
+    {
+      "english": "How much does this cost, please?",
+      "chinese": "这个多少钱, 请问。",
+      "transliteration": "Zhè ge duō shǎo qián, qǐng wèn.",
+      "category": "Numbers",
+      "generated_at": "2026-12-08T21:21:41.657820"
+    },
+    {
+      "english": "Can I have one more, please?",
+      "chinese": "再给我一个, 好吗？",
+      "transliteration": "Zài gěi wǒ yí ge, hǎo ma?",
+      "category": "Numbers",
+      "generated_at": "2026-12-08T21:21:41.657833"
+    },
+    {
+      "english": "I want two of these.",
+      "chinese": "我要两份这个。",
+      "transliteration": "Wǒ yào liǎng fèn zhè ge.",
+      "category": "Numbers",
+      "generated_at": "2026-12-08T21:21:41.657834"
     }
   ],
-  "last_updated": "2026-12-08T14:17:02.990467"
+  "last_updated": "2026-12-08T21:21:41.657836"
 }
