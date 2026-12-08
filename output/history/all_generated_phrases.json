@@ -10156,7 +10156,28 @@
       "transliteration": "Nǐ xiàn zài qù nǎ er?",
       "category": "Taxi",
       "generated_at": "2026-12-08T07:33:25.952641"
+    },
+    {
+      "english": "Where do we hand in homework?",
+      "chinese": "作业要交到哪儿？",
+      "transliteration": "Zuòyè yào jiāo dào nǎr?",
+      "category": "School",
+      "generated_at": "2026-12-08T14:17:02.990452"
+    },
+    {
+      "english": "I forgot my notebook, sorry.",
+      "chinese": "我把笔记本忘家了。",
+      "transliteration": "Wǒ bǎ bǐjìběn wàng jiā le.",
+      "category": "School",
+      "generated_at": "2026-12-08T14:17:02.990464"
+    },
+    {
+      "english": "Do we need to write this down?",
+      "chinese": "这个要记下来吗？",
+      "transliteration": "Zhège yào jì xiàlái ma?",
+      "category": "School",
+      "generated_at": "2026-12-08T14:17:02.990465"
     }
   ],
-  "last_updated": "2026-12-08T07:33:25.952643"
+  "last_updated": "2026-12-08T14:17:02.990467"
 }
