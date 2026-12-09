@@ -10198,7 +10198,28 @@
       "transliteration": "Wǒ yào liǎng fèn zhè ge.",
       "category": "Numbers",
       "generated_at": "2026-12-08T21:21:41.657834"
+    },
+    {
+      "english": "It looks like fog is coming.",
+      "chinese": "看起来要起雾了。",
+      "transliteration": "Kàn qǐlái yào qǐ wù le",
+      "category": "Weather",
+      "generated_at": "2026-12-09T06:37:06.089169"
+    },
+    {
+      "english": "It's raining on and off.",
+      "chinese": "小雨一阵一阵的。",
+      "transliteration": "Xiǎo yǔ yí zhèn yí zhèn de",
+      "category": "Weather",
+      "generated_at": "2026-12-09T06:37:06.089180"
+    },
+    {
+      "english": "Rain is coming down hard.",
+      "chinese": "雨下得很大。",
+      "transliteration": "Yǔ xià de hěn dà",
+      "category": "Weather",
+      "generated_at": "2026-12-09T06:37:06.089181"
     }
   ],
-  "last_updated": "2026-12-08T21:21:41.657836"
+  "last_updated": "2026-12-09T06:37:06.089183"
 }
