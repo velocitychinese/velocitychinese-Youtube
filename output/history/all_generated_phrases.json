@@ -10219,7 +10219,28 @@
       "transliteration": "Yǔ xià de hěn dà",
       "category": "Weather",
       "generated_at": "2026-12-09T06:37:06.089181"
+    },
+    {
+      "english": "Let’s decide the time, first.",
+      "chinese": "咱们先把时间定下来。",
+      "transliteration": "Zán men xiān bǎ shí jiān dìng xià lái",
+      "category": "Making Plans",
+      "generated_at": "2026-12-09T16:30:49.164762"
+    },
+    {
+      "english": "We should pick a place to meet.",
+      "chinese": "我们先选个见面地点。",
+      "transliteration": "Wǒ men xiān xuǎn gè jiàn miàn dì diǎn",
+      "category": "Making Plans",
+      "generated_at": "2026-12-09T16:30:49.164780"
+    },
+    {
+      "english": "I’ll handle the tickets, you relax.",
+      "chinese": "票我来买，你就别操心了。",
+      "transliteration": "Piào wǒ lái mǎi, nǐ jiù bié cāo xīn le",
+      "category": "Making Plans",
+      "generated_at": "2026-12-09T16:30:49.164782"
     }
   ],
-  "last_updated": "2026-12-09T06:37:06.089183"
+  "last_updated": "2026-12-09T16:30:49.164784"
 }
