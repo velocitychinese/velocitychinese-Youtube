@@ -10240,7 +10240,28 @@
       "transliteration": "Piào wǒ lái mǎi, nǐ jiù bié cāo xīn le",
       "category": "Making Plans",
       "generated_at": "2026-12-09T16:30:49.164782"
+    },
+    {
+      "english": "I’m logging in now.",
+      "chinese": "我现在登录一下。",
+      "transliteration": "Wǒ xiànzài dēnglù yíxià",
+      "category": "Work",
+      "generated_at": "2026-12-10T00:02:26.704288"
+    },
+    {
+      "english": "I’ll be right there.",
+      "chinese": "我马上过去。",
+      "transliteration": "Wǒ mǎshàng guòqù",
+      "category": "Work",
+      "generated_at": "2026-12-10T00:02:26.704304"
+    },
+    {
+      "english": "Let me check the file.",
+      "chinese": "我先帮你看看文件。",
+      "transliteration": "Wǒ xiān bāng nǐ kànkan wénjiàn",
+      "category": "Work",
+      "generated_at": "2026-12-10T00:02:26.704306"
     }
   ],
-  "last_updated": "2026-12-09T16:30:49.164784"
+  "last_updated": "2026-12-10T00:02:26.704307"
 }
