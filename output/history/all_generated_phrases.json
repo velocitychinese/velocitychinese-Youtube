@@ -10261,7 +10261,28 @@
       "transliteration": "Wǒ xiān bāng nǐ kànkan wénjiàn",
       "category": "Work",
       "generated_at": "2026-12-10T00:02:26.704306"
+    },
+    {
+      "english": "Are you free tonight, maybe?",
+      "chinese": "你今晚有空吗？要不要聊聊",
+      "transliteration": "Nǐ jīn wǎn yǒu kòng ma？ yào bù yào liáo liáo",
+      "category": "Dating",
+      "generated_at": "2026-12-10T10:19:52.206895"
+    },
+    {
+      "english": "I noticed you, and I’m interested.",
+      "chinese": "我看见你了，我对你有点意思",
+      "transliteration": "Wǒ kàn jiàn nǐ le， wǒ duì nǐ yǒu diǎn yì si",
+      "category": "Dating",
+      "generated_at": "2026-12-10T10:19:52.206909"
+    },
+    {
+      "english": "We should grab coffee sometime.",
+      "chinese": "咱们改天去喝杯咖啡",
+      "transliteration": "Zán men gǎi tiān qù hē bēi kā fēi",
+      "category": "Dating",
+      "generated_at": "2026-12-10T10:19:52.206911"
     }
   ],
-  "last_updated": "2026-12-10T00:02:26.704307"
+  "last_updated": "2026-12-10T10:19:52.206913"
 }
