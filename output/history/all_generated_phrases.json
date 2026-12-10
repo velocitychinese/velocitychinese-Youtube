@@ -10282,7 +10282,28 @@
       "transliteration": "Zán men gǎi tiān qù hē bēi kā fēi",
       "category": "Dating",
       "generated_at": "2026-12-10T10:19:52.206911"
+    },
+    {
+      "english": "My phone is too hot to use.",
+      "chinese": "我手机太烫了，先别用。",
+      "transliteration": "Wǒ shǒujī tài tàng le, xiān bié yòng.",
+      "category": "Technology",
+      "generated_at": "2026-12-10T18:01:26.767209"
+    },
+    {
+      "english": "The app keeps crashing on me.",
+      "chinese": "这软件老是崩溃。",
+      "transliteration": "Zhè ruǎnjiàn lǎo shì bēngkuì.",
+      "category": "Technology",
+      "generated_at": "2026-12-10T18:01:26.767222"
+    },
+    {
+      "english": "I lost my saved settings.",
+      "chinese": "我把保存的设置弄丢了。",
+      "transliteration": "Wǒ bǎ bǎocún de shèzhì nòng diū le.",
+      "category": "Technology",
+      "generated_at": "2026-12-10T18:01:26.767224"
     }
   ],
-  "last_updated": "2026-12-10T10:19:52.206913"
+  "last_updated": "2026-12-10T18:01:26.767227"
 }
