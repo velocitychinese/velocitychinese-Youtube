@@ -10324,7 +10324,28 @@
       "transliteration": "Wǒ jīng cháng zǎo shang pǎo bù",
       "category": "Hobbies",
       "generated_at": "2026-12-11T02:36:12.242611"
+    },
+    {
+      "english": "Great job, you learn fast.",
+      "chinese": "你学得真快，做得很好。",
+      "transliteration": "Nǐ xué de zhēn kuài, zuò de hěn hǎo",
+      "category": "Compliments",
+      "generated_at": "2026-12-11T11:32:17.356956"
+    },
+    {
+      "english": "You’re doing better than yesterday.",
+      "chinese": "你比昨天进步多了。",
+      "transliteration": "Nǐ bǐ zuótiān jìnbù duō le",
+      "category": "Compliments",
+      "generated_at": "2026-12-11T11:32:17.356968"
+    },
+    {
+      "english": "That was really smart of you.",
+      "chinese": "你这个想法很聪明。",
+      "transliteration": "Nǐ zhège xiǎngfǎ hěn cōngmíng",
+      "category": "Compliments",
+      "generated_at": "2026-12-11T11:32:17.356970"
     }
   ],
-  "last_updated": "2026-12-11T02:36:12.242612"
+  "last_updated": "2026-12-11T11:32:17.356972"
 }
