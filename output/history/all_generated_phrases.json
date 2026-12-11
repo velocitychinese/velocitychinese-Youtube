@@ -10303,7 +10303,28 @@
       "transliteration": "Wǒ bǎ bǎocún de shèzhì nòng diū le.",
       "category": "Technology",
       "generated_at": "2026-12-10T18:01:26.767224"
+    },
+    {
+      "english": "I like taking photos after work.",
+      "chinese": "下班后我喜欢拍照。",
+      "transliteration": "Xià bān hòu wǒ xǐ huān pāi zhào",
+      "category": "Hobbies",
+      "generated_at": "2026-12-11T02:36:12.242596"
+    },
+    {
+      "english": "I’m learning to cook new dishes.",
+      "chinese": "我在学做新菜。",
+      "transliteration": "Wǒ zài xué zuò xīn cài",
+      "category": "Hobbies",
+      "generated_at": "2026-12-11T02:36:12.242609"
+    },
+    {
+      "english": "I often go for a morning run.",
+      "chinese": "我经常早上跑步。",
+      "transliteration": "Wǒ jīng cháng zǎo shang pǎo bù",
+      "category": "Hobbies",
+      "generated_at": "2026-12-11T02:36:12.242611"
     }
   ],
-  "last_updated": "2026-12-10T18:01:26.767227"
+  "last_updated": "2026-12-11T02:36:12.242612"
 }
