@@ -10345,7 +10345,28 @@
       "transliteration": "Nǐ zhège xiǎngfǎ hěn cōngmíng",
       "category": "Compliments",
       "generated_at": "2026-12-11T11:32:17.356970"
+    },
+    {
+      "english": "I’m excited for what’s next.",
+      "chinese": "我有点迫不及待了。",
+      "transliteration": "Wǒ yǒudiǎn pò bù jídài le.",
+      "category": "Emotions",
+      "generated_at": "2026-12-11T19:25:15.201924"
+    },
+    {
+      "english": "I’m proud of you, sincerely.",
+      "chinese": "我真心为你高兴。",
+      "transliteration": "Wǒ zhēnxīn wèi nǐ gāoxìng.",
+      "category": "Emotions",
+      "generated_at": "2026-12-11T19:25:15.201934"
+    },
+    {
+      "english": "I can finally breathe easy.",
+      "chinese": "我这下终于踏实了。",
+      "transliteration": "Wǒ zhèxià zhōngyú tàshí le.",
+      "category": "Emotions",
+      "generated_at": "2026-12-11T19:25:15.201936"
     }
   ],
-  "last_updated": "2026-12-11T11:32:17.356972"
+  "last_updated": "2026-12-11T19:25:15.201938"
 }
