@@ -10387,7 +10387,28 @@
       "transliteration": "Nǐ chī le ma?",
       "category": "Friends",
       "generated_at": "2026-12-12T02:26:06.535303"
+    },
+    {
+      "english": "One more espresso, please.",
+      "chinese": "再来一杯美式，谢谢。",
+      "transliteration": "Zài lái yì bēi měi shì, xiè xie",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-12T11:49:47.421886"
+    },
+    {
+      "english": "I’d like a cappuccino.",
+      "chinese": "给我来杯卡布奇诺。",
+      "transliteration": "Gěi wǒ lái bēi kǎ bù qí nuò",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-12T11:49:47.421897"
+    },
+    {
+      "english": "Make it iced, please.",
+      "chinese": "要冰的，麻烦了。",
+      "transliteration": "Yào bīng de, má fan le",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-12T11:49:47.421899"
     }
   ],
-  "last_updated": "2026-12-12T02:26:06.535305"
+  "last_updated": "2026-12-12T11:49:47.421901"
 }
