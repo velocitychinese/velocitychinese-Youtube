@@ -10366,7 +10366,28 @@
       "transliteration": "Wǒ zhèxià zhōngyú tàshí le.",
       "category": "Emotions",
       "generated_at": "2026-12-11T19:25:15.201936"
+    },
+    {
+      "english": "Long time no see, how have you been?",
+      "chinese": "好久不见，你最近还好吗？",
+      "transliteration": "Hǎo jiǔ bú jiàn, nǐ zuì jìn hái hǎo ma?",
+      "category": "Friends",
+      "generated_at": "2026-12-12T02:26:06.535285"
+    },
+    {
+      "english": "I’m on my way, wait a sec.",
+      "chinese": "我这就来，你等我一下。",
+      "transliteration": "Wǒ zhè jiù lái, nǐ děng wǒ yí xià.",
+      "category": "Friends",
+      "generated_at": "2026-12-12T02:26:06.535301"
+    },
+    {
+      "english": "Did you eat already?",
+      "chinese": "你吃了吗？",
+      "transliteration": "Nǐ chī le ma?",
+      "category": "Friends",
+      "generated_at": "2026-12-12T02:26:06.535303"
     }
   ],
-  "last_updated": "2026-12-11T19:25:15.201938"
+  "last_updated": "2026-12-12T02:26:06.535305"
 }
