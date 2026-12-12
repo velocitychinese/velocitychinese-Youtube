@@ -10408,7 +10408,28 @@
       "transliteration": "Yào bīng de, má fan le",
       "category": "Coffee Shop",
       "generated_at": "2026-12-12T11:49:47.421899"
+    },
+    {
+      "english": "Hi, what are you up to today?",
+      "chinese": "嗨，你今天忙什么呢？",
+      "transliteration": "Hāi, nǐ jīntiān máng shénme ne?",
+      "category": "Introductions",
+      "generated_at": "2026-12-12T18:01:55.337004"
+    },
+    {
+      "english": "Hey, how's everything going for you?",
+      "chinese": "嘿，你最近怎么样？",
+      "transliteration": "Hēi, nǐ zuìjìn zěnme yàng?",
+      "category": "Introductions",
+      "generated_at": "2026-12-12T18:01:55.337015"
+    },
+    {
+      "english": "Long time, you look great today.",
+      "chinese": "好久不见，你今天挺精神的。",
+      "transliteration": "Hǎojiǔ bù jiàn, nǐ jīntiān tǐng jīngshén de.",
+      "category": "Introductions",
+      "generated_at": "2026-12-12T18:01:55.337017"
     }
   ],
-  "last_updated": "2026-12-12T11:49:47.421901"
+  "last_updated": "2026-12-12T18:01:55.337019"
 }
