@@ -10471,7 +10471,28 @@
       "transliteration": "Zhè tàng chē jǐ diǎn fā?",
       "category": "Travel",
       "generated_at": "2026-12-13T09:34:41.401707"
+    },
+    {
+      "english": "Sorry, I didn't understand you.",
+      "chinese": "不好意思，我没听懂。",
+      "transliteration": "Bú hǎo yì si, wǒ méi tīng dǒng",
+      "category": "Apologizing",
+      "generated_at": "2026-12-13T17:30:50.288482"
+    },
+    {
+      "english": "Sorry, please forgive me for this.",
+      "chinese": "不好意思，这个我做得不对。",
+      "transliteration": "Bú hǎo yì si, zhè ge wǒ zuò de bù duì",
+      "category": "Apologizing",
+      "generated_at": "2026-12-13T17:30:50.288496"
+    },
+    {
+      "english": "Sorry, I grabbed the wrong thing.",
+      "chinese": "对不起，我拿错了。",
+      "transliteration": "Duì bu qǐ, wǒ ná cuò le",
+      "category": "Apologizing",
+      "generated_at": "2026-12-13T17:30:50.288497"
     }
   ],
-  "last_updated": "2026-12-13T09:34:41.401708"
+  "last_updated": "2026-12-13T17:30:50.288498"
 }
