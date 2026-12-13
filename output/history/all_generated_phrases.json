@@ -10450,7 +10450,28 @@
       "transliteration": "Fàn hái yào děng duōjiǔ?",
       "category": "Restaurant",
       "generated_at": "2026-12-13T01:08:21.800838"
+    },
+    {
+      "english": "Excuse me, where is the ticket office?",
+      "chinese": "不好意思，票务在哪里？",
+      "transliteration": "Bù hǎo yì sī, piào wù zài nǎ lǐ?",
+      "category": "Travel",
+      "generated_at": "2026-12-13T09:34:41.401694"
+    },
+    {
+      "english": "Can I store my luggage here?",
+      "chinese": "我可以寄存行李吗？",
+      "transliteration": "Wǒ kě yǐ jì cún xíng lǐ ma?",
+      "category": "Travel",
+      "generated_at": "2026-12-13T09:34:41.401705"
+    },
+    {
+      "english": "What time does this train depart?",
+      "chinese": "这趟车几点发？",
+      "transliteration": "Zhè tàng chē jǐ diǎn fā?",
+      "category": "Travel",
+      "generated_at": "2026-12-13T09:34:41.401707"
     }
   ],
-  "last_updated": "2026-12-13T01:08:21.800840"
+  "last_updated": "2026-12-13T09:34:41.401708"
 }
