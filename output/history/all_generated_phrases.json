@@ -10429,7 +10429,28 @@
       "transliteration": "Hǎojiǔ bù jiàn, nǐ jīntiān tǐng jīngshén de.",
       "category": "Introductions",
       "generated_at": "2026-12-12T18:01:55.337017"
+    },
+    {
+      "english": "I’m allergic to peanuts, please be careful.",
+      "chinese": "我对花生过敏, 麻烦注意一下。",
+      "transliteration": "Wǒ duì huāshēng guòmǐn, máfan zhùyì yíxià.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-13T01:08:21.800820"
+    },
+    {
+      "english": "Can we sit by the window?",
+      "chinese": "我们可以坐窗边吗？",
+      "transliteration": "Wǒmen kěyǐ zuò chuāngbiān ma?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-13T01:08:21.800837"
+    },
+    {
+      "english": "How long will the food take?",
+      "chinese": "饭还要等多久？",
+      "transliteration": "Fàn hái yào děng duōjiǔ?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-13T01:08:21.800838"
     }
   ],
-  "last_updated": "2026-12-12T18:01:55.337019"
+  "last_updated": "2026-12-13T01:08:21.800840"
 }
