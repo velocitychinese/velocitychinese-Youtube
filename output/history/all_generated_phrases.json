@@ -10513,7 +10513,28 @@
       "transliteration": "Wǒ yē zhù le, chuǎn bu guò qì!",
       "category": "Emergency",
       "generated_at": "2026-12-14T00:50:33.538729"
+    },
+    {
+      "english": "What time is it now?",
+      "chinese": "现在几点了？",
+      "transliteration": "Xiànzài jǐ diǎn le?",
+      "category": "Time",
+      "generated_at": "2026-12-14T09:58:31.597796"
+    },
+    {
+      "english": "We’re running a bit late.",
+      "chinese": "我们有点来不及了。",
+      "transliteration": "Wǒmen yǒudiǎn lái bù jí le.",
+      "category": "Time",
+      "generated_at": "2026-12-14T09:58:31.597808"
+    },
+    {
+      "english": "Can we meet tomorrow morning?",
+      "chinese": "我们明天早上见行吗？",
+      "transliteration": "Wǒmen míngtiān zǎoshang jiàn xíng ma?",
+      "category": "Time",
+      "generated_at": "2026-12-14T09:58:31.597809"
     }
   ],
-  "last_updated": "2026-12-14T00:50:33.538732"
+  "last_updated": "2026-12-14T09:58:31.597810"
 }
