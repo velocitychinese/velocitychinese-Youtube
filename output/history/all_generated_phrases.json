@@ -10492,7 +10492,28 @@
       "transliteration": "Duì bu qǐ, wǒ ná cuò le",
       "category": "Apologizing",
       "generated_at": "2026-12-13T17:30:50.288497"
+    },
+    {
+      "english": "Stop, I need help right now!",
+      "chinese": "别动，我需要马上帮助！",
+      "transliteration": "Bié dòng, wǒ xūyào mǎshàng bāngzhù!",
+      "category": "Emergency",
+      "generated_at": "2026-12-14T00:50:33.538703"
+    },
+    {
+      "english": "Please help me, something hurts!",
+      "chinese": "帮帮我，我疼得厉害！",
+      "transliteration": "Bāng bāng wǒ, wǒ téng de lìhài!",
+      "category": "Emergency",
+      "generated_at": "2026-12-14T00:50:33.538726"
+    },
+    {
+      "english": "I’m choking, I can’t breathe!",
+      "chinese": "我噎住了，喘不过气！",
+      "transliteration": "Wǒ yē zhù le, chuǎn bu guò qì!",
+      "category": "Emergency",
+      "generated_at": "2026-12-14T00:50:33.538729"
     }
   ],
-  "last_updated": "2026-12-13T17:30:50.288498"
+  "last_updated": "2026-12-14T00:50:33.538732"
 }
