@@ -10534,7 +10534,28 @@
       "transliteration": "Wǒmen míngtiān zǎoshang jiàn xíng ma?",
       "category": "Time",
       "generated_at": "2026-12-14T09:58:31.597809"
+    },
+    {
+      "english": "How’s your day going so far?",
+      "chinese": "你今天感觉怎么样？",
+      "transliteration": "Nǐ jīntiān gǎnjué zěnmeyàng?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-14T19:01:19.528746"
+    },
+    {
+      "english": "What did you do today?",
+      "chinese": "你今天都做了些什么？",
+      "transliteration": "Nǐ jīntiān dōu zuò le xiē shénme?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-14T19:01:19.528758"
+    },
+    {
+      "english": "Did you have a good weekend?",
+      "chinese": "你周末过得怎么样？",
+      "transliteration": "Nǐ zhōumò guò de zěnmeyàng?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-14T19:01:19.528760"
     }
   ],
-  "last_updated": "2026-12-14T09:58:31.597810"
+  "last_updated": "2026-12-14T19:01:19.528762"
 }
