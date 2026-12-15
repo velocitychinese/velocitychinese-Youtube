@@ -10597,7 +10597,28 @@
       "transliteration": "Bié chǎo le, wǒ zài tīng ne.",
       "category": "Family",
       "generated_at": "2026-12-15T16:02:06.834317"
+    },
+    {
+      "english": "Do you have this in black?",
+      "chinese": "你们有黑色的吗？",
+      "transliteration": "Nǐmen yǒu hēisè de ma?",
+      "category": "Shopping",
+      "generated_at": "2026-12-15T22:58:33.702113"
+    },
+    {
+      "english": "Is this on sale today?",
+      "chinese": "今天有优惠吗？",
+      "transliteration": "Jīntiān yǒu yōuhuì ma?",
+      "category": "Shopping",
+      "generated_at": "2026-12-15T22:58:33.702123"
+    },
+    {
+      "english": "Can I see the price tag?",
+      "chinese": "我看看价格牌可以吗？",
+      "transliteration": "Wǒ kànkan jiàgé pái kěyǐ ma?",
+      "category": "Shopping",
+      "generated_at": "2026-12-15T22:58:33.702125"
     }
   ],
-  "last_updated": "2026-12-15T16:02:06.834319"
+  "last_updated": "2026-12-15T22:58:33.702126"
 }
