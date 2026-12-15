@@ -10576,7 +10576,28 @@
       "transliteration": "Wǒ hóulóng téng de lìhài, dōu kuài tūn bù xià qù le.",
       "category": "Health",
       "generated_at": "2026-12-15T06:34:57.723288"
+    },
+    {
+      "english": "Mom, I’m running late again.",
+      "chinese": "妈，我又要迟到了。",
+      "transliteration": "Mā, wǒ yòu yào chídào le.",
+      "category": "Family",
+      "generated_at": "2026-12-15T16:02:06.834304"
+    },
+    {
+      "english": "Dad, can we go now?",
+      "chinese": "爸，我们现在走吗？",
+      "transliteration": "Bà, wǒmen xiànzài zǒu ma?",
+      "category": "Family",
+      "generated_at": "2026-12-15T16:02:06.834316"
+    },
+    {
+      "english": "Stop, please. I’m listening.",
+      "chinese": "别吵了，我在听呢。",
+      "transliteration": "Bié chǎo le, wǒ zài tīng ne.",
+      "category": "Family",
+      "generated_at": "2026-12-15T16:02:06.834317"
     }
   ],
-  "last_updated": "2026-12-15T06:34:57.723290"
+  "last_updated": "2026-12-15T16:02:06.834319"
 }
