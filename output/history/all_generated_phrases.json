@@ -10555,7 +10555,28 @@
       "transliteration": "Nǐ zhōumò guò de zěnmeyàng?",
       "category": "Small Talk",
       "generated_at": "2026-12-14T19:01:19.528760"
+    },
+    {
+      "english": "My stomach is really upset today, sorry.",
+      "chinese": "我今天肚子不舒服，抱歉。",
+      "transliteration": "Wǒ jīntiān dùzi bù shūfu, bàoqiàn.",
+      "category": "Health",
+      "generated_at": "2026-12-15T06:34:57.723275"
+    },
+    {
+      "english": "I feel dizzy when I stand up.",
+      "chinese": "我一站起来就有点头晕。",
+      "transliteration": "Wǒ yì zhàn qǐlái jiù yǒudiǎn tóuyūn.",
+      "category": "Health",
+      "generated_at": "2026-12-15T06:34:57.723286"
+    },
+    {
+      "english": "My throat hurts a lot, I’m swallowing.",
+      "chinese": "我喉咙疼得厉害，都快吞不下去了。",
+      "transliteration": "Wǒ hóulóng téng de lìhài, dōu kuài tūn bù xià qù le.",
+      "category": "Health",
+      "generated_at": "2026-12-15T06:34:57.723288"
     }
   ],
-  "last_updated": "2026-12-14T19:01:19.528762"
+  "last_updated": "2026-12-15T06:34:57.723290"
 }
