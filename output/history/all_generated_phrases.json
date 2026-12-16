@@ -10660,7 +10660,28 @@
       "transliteration": "Wǒ bǎ tóufa ràng shùn, zài zhā qǐlái",
       "category": "Daily Routine",
       "generated_at": "2026-12-16T09:46:52.780553"
+    },
+    {
+      "english": "Hi, is check-in possible now?",
+      "chinese": "你好，现在能办理入住吗？",
+      "transliteration": "Nǐ hǎo, xiànzài néng bànlǐ rùzhù ma?",
+      "category": "Hotel",
+      "generated_at": "2026-12-16T14:16:09.927988"
+    },
+    {
+      "english": "I’d like to check in early, please.",
+      "chinese": "我想早点入住，可以吗？",
+      "transliteration": "Wǒ xiǎng zǎodiǎn rùzhù, kěyǐ ma?",
+      "category": "Hotel",
+      "generated_at": "2026-12-16T14:16:09.928002"
+    },
+    {
+      "english": "Where is the front desk?",
+      "chinese": "请问前台在哪儿？",
+      "transliteration": "Qǐngwèn qiántái zài nǎr?",
+      "category": "Hotel",
+      "generated_at": "2026-12-16T14:16:09.928003"
     }
   ],
-  "last_updated": "2026-12-16T09:46:52.780554"
+  "last_updated": "2026-12-16T14:16:09.928005"
 }
