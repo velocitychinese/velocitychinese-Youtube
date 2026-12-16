@@ -10681,7 +10681,28 @@
       "transliteration": "Qǐngwèn qiántái zài nǎr?",
       "category": "Hotel",
       "generated_at": "2026-12-16T14:16:09.928003"
+    },
+    {
+      "english": "Can we move this meeting to 3?",
+      "chinese": "我们能把会议改到三点吗？",
+      "transliteration": "Wǒmen néng bǎ huìyì gǎi dào sān diǎn ma?",
+      "category": "Business",
+      "generated_at": "2026-12-16T19:27:32.948556"
+    },
+    {
+      "english": "I’ll send you the latest report.",
+      "chinese": "我把最新报告发你。",
+      "transliteration": "Wǒ bǎ zuìxīn bàogào fā nǐ",
+      "category": "Business",
+      "generated_at": "2026-12-16T19:27:32.948566"
+    },
+    {
+      "english": "Thanks for the quick turnaround.",
+      "chinese": "谢谢你这么快就搞定。",
+      "transliteration": "Xièxie nǐ zhème kuài jiù gǎodìng",
+      "category": "Business",
+      "generated_at": "2026-12-16T19:27:32.948568"
     }
   ],
-  "last_updated": "2026-12-16T14:16:09.928005"
+  "last_updated": "2026-12-16T19:27:32.948570"
 }
