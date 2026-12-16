@@ -10639,7 +10639,28 @@
       "transliteration": "Wǒ děi tí qián duō jiǔ dào",
       "category": "Airport",
       "generated_at": "2026-12-16T04:19:41.474851"
+    },
+    {
+      "english": "I grab some water, then head out.",
+      "chinese": "我先喝点水，然后出门。",
+      "transliteration": "Wǒ xiān hē diǎn shuǐ, ránhòu chūmén",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T09:46:52.780536"
+    },
+    {
+      "english": "I freshen up, then start my day.",
+      "chinese": "我收拾一下，就开始一天。",
+      "transliteration": "Wǒ shōushí yíxià, jiù kāishǐ yì tiān",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T09:46:52.780551"
+    },
+    {
+      "english": "I loosen my hair and tie it back.",
+      "chinese": "我把头发弄顺，再扎起来。",
+      "transliteration": "Wǒ bǎ tóufa ràng shùn, zài zhā qǐlái",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T09:46:52.780553"
     }
   ],
-  "last_updated": "2026-12-16T04:19:41.474853"
+  "last_updated": "2026-12-16T09:46:52.780554"
 }
