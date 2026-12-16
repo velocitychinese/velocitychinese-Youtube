@@ -10618,7 +10618,28 @@
       "transliteration": "Wǒ kànkan jiàgé pái kěyǐ ma?",
       "category": "Shopping",
       "generated_at": "2026-12-15T22:58:33.702125"
+    },
+    {
+      "english": "Where do I go for security?",
+      "chinese": "安检那边怎么走？",
+      "transliteration": "ān jiǎn nà biān zěn me zǒu",
+      "category": "Airport",
+      "generated_at": "2026-12-16T04:19:41.474838"
+    },
+    {
+      "english": "I have a boarding pass, thanks.",
+      "chinese": "我有登机牌，谢谢。",
+      "transliteration": "Wǒ yǒu dēng jī pái, xiè xie",
+      "category": "Airport",
+      "generated_at": "2026-12-16T04:19:41.474849"
+    },
+    {
+      "english": "How early should I arrive?",
+      "chinese": "我得提前多久到？",
+      "transliteration": "Wǒ děi tí qián duō jiǔ dào",
+      "category": "Airport",
+      "generated_at": "2026-12-16T04:19:41.474851"
     }
   ],
-  "last_updated": "2026-12-15T22:58:33.702126"
+  "last_updated": "2026-12-16T04:19:41.474853"
 }
