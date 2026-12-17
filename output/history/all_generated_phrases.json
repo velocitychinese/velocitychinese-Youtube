@@ -10723,7 +10723,28 @@
       "transliteration": "Hāi, nǐ zuìjìn zěnmeyàng",
       "category": "Greetings",
       "generated_at": "2026-12-17T02:14:19.827001"
+    },
+    {
+      "english": "Hi, please take me to the mall.",
+      "chinese": "你好，去商场可以吗？",
+      "transliteration": "Nǐ hǎo, qù shāngchǎng kě yǐ ma?",
+      "category": "Taxi",
+      "generated_at": "2026-12-17T09:42:25.033749"
+    },
+    {
+      "english": "Can you drive me to Zhongshan Street?",
+      "chinese": "能带我去中山路吗？",
+      "transliteration": "Néng dài wǒ qù Zhōngshān lù ma?",
+      "category": "Taxi",
+      "generated_at": "2026-12-17T09:42:25.033765"
+    },
+    {
+      "english": "I’m in a hurry, please go fast.",
+      "chinese": "我有点赶时间，麻烦快点。",
+      "transliteration": "Wǒ yǒu diǎn gǎn shíjiān, máfan kuài diǎn.",
+      "category": "Taxi",
+      "generated_at": "2026-12-17T09:42:25.033767"
     }
   ],
-  "last_updated": "2026-12-17T02:14:19.827003"
+  "last_updated": "2026-12-17T09:42:25.033770"
 }
