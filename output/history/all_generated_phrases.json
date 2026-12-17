@@ -10702,7 +10702,28 @@
       "transliteration": "Xièxie nǐ zhème kuài jiù gǎodìng",
       "category": "Business",
       "generated_at": "2026-12-16T19:27:32.948568"
+    },
+    {
+      "english": "Hello, nice to meet you",
+      "chinese": "你好，很高兴认识你",
+      "transliteration": "Nǐ hǎo, hěn gāo xìng rènshi nǐ",
+      "category": "Greetings",
+      "generated_at": "2026-12-17T02:14:19.826987"
+    },
+    {
+      "english": "Hey, long time no see",
+      "chinese": "嘿，好久不见",
+      "transliteration": "Hēi, hǎojiǔ bújiàn",
+      "category": "Greetings",
+      "generated_at": "2026-12-17T02:14:19.826999"
+    },
+    {
+      "english": "Hi there, how have you been?",
+      "chinese": "嗨，你最近怎么样",
+      "transliteration": "Hāi, nǐ zuìjìn zěnmeyàng",
+      "category": "Greetings",
+      "generated_at": "2026-12-17T02:14:19.827001"
     }
   ],
-  "last_updated": "2026-12-16T19:27:32.948570"
+  "last_updated": "2026-12-17T02:14:19.827003"
 }
