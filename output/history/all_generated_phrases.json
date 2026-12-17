@@ -10744,7 +10744,28 @@
       "transliteration": "Wǒ yǒu diǎn gǎn shíjiān, máfan kuài diǎn.",
       "category": "Taxi",
       "generated_at": "2026-12-17T09:42:25.033767"
+    },
+    {
+      "english": "The sun is out, at last.",
+      "chinese": "太阳出来了，总算。",
+      "transliteration": "Tài yáng chū lái le, zǒng suàn.",
+      "category": "Weather",
+      "generated_at": "2026-12-17T15:47:57.962517"
+    },
+    {
+      "english": "It feels a bit chilly today.",
+      "chinese": "今天有点冷。",
+      "transliteration": "Jīntiān yǒudiǎn lěng.",
+      "category": "Weather",
+      "generated_at": "2026-12-17T15:47:57.962530"
+    },
+    {
+      "english": "The air is humid right now.",
+      "chinese": "现在空气有点闷。",
+      "transliteration": "Xiànzài kōngqì yǒudiǎn mèn.",
+      "category": "Weather",
+      "generated_at": "2026-12-17T15:47:57.962531"
     }
   ],
-  "last_updated": "2026-12-17T09:42:25.033770"
+  "last_updated": "2026-12-17T15:47:57.962533"
 }
