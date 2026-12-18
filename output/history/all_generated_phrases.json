@@ -10765,7 +10765,28 @@
       "transliteration": "Xiànzài kōngqì yǒudiǎn mèn.",
       "category": "Weather",
       "generated_at": "2026-12-17T15:47:57.962531"
+    },
+    {
+      "english": "Can I have this without onions?",
+      "chinese": "这个不要葱行吗？",
+      "transliteration": "Zhè ge bú yào cōng xíng ma?",
+      "category": "Food",
+      "generated_at": "2026-12-18T01:24:12.620218"
+    },
+    {
+      "english": "How much is the fried rice?",
+      "chinese": "这份炒饭多少钱？",
+      "transliteration": "Zhè fèn chǎo fàn duō shǎo qián?",
+      "category": "Food",
+      "generated_at": "2026-12-18T01:24:12.620229"
+    },
+    {
+      "english": "Please add more chili on top.",
+      "chinese": "再给我多放点辣椒。",
+      "transliteration": "Zài gěi wǒ duō fàng diǎn là jiāo.",
+      "category": "Food",
+      "generated_at": "2026-12-18T01:24:12.620231"
     }
   ],
-  "last_updated": "2026-12-17T15:47:57.962533"
+  "last_updated": "2026-12-18T01:24:12.620233"
 }
