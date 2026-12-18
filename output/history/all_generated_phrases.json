@@ -10786,7 +10786,28 @@
       "transliteration": "Zài gěi wǒ duō fàng diǎn là jiāo.",
       "category": "Food",
       "generated_at": "2026-12-18T01:24:12.620231"
+    },
+    {
+      "english": "Hi, where’s the classroom?",
+      "chinese": "嗨，教室在哪儿？",
+      "transliteration": "Hí zài jǐng chù yìng?",
+      "category": "School",
+      "generated_at": "2026-12-18T09:29:25.814979"
+    },
+    {
+      "english": "How do you pronounce this?",
+      "chinese": "这个怎么念？",
+      "transliteration": "Zhège zěnme niàn?",
+      "category": "School",
+      "generated_at": "2026-12-18T09:29:25.814989"
+    },
+    {
+      "english": "Could you say that again?",
+      "chinese": "你再说一遍，好吗？",
+      "transliteration": "Nǐ zài shuō yí biàn, hǎo ma?",
+      "category": "School",
+      "generated_at": "2026-12-18T09:29:25.814991"
     }
   ],
-  "last_updated": "2026-12-18T01:24:12.620233"
+  "last_updated": "2026-12-18T09:29:25.814993"
 }
