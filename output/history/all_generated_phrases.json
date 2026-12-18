@@ -10807,7 +10807,28 @@
       "transliteration": "Nǐ zài shuō yí biàn, hǎo ma?",
       "category": "School",
       "generated_at": "2026-12-18T09:29:25.814991"
+    },
+    {
+      "english": "I’ll take care of the schedule.",
+      "chinese": "我来安排时间表。",
+      "transliteration": "Wǒ lái ānpái shíjiàobǎo.",
+      "category": "Work",
+      "generated_at": "2026-12-18T15:45:21.659932"
+    },
+    {
+      "english": "Can you review this quickly, please?",
+      "chinese": "你帮我快看一下行不行？",
+      "transliteration": "Nǐ bāng wǒ kuài kàn yíxià xíng bù xíng?",
+      "category": "Work",
+      "generated_at": "2026-12-18T15:45:21.659943"
+    },
+    {
+      "english": "Hold on, I’m on it.",
+      "chinese": "等一下，我马上弄。",
+      "transliteration": "Děng yíxià, wǒ mǎshàng nòng.",
+      "category": "Work",
+      "generated_at": "2026-12-18T15:45:21.659945"
     }
   ],
-  "last_updated": "2026-12-18T09:29:25.814993"
+  "last_updated": "2026-12-18T15:45:21.659947"
 }
