@@ -10828,7 +10828,28 @@
       "transliteration": "Děng yíxià, wǒ mǎshàng nòng.",
       "category": "Work",
       "generated_at": "2026-12-18T15:45:21.659945"
+    },
+    {
+      "english": "Do you take cash, please?",
+      "chinese": "你们收现金吗？",
+      "transliteration": "Nǐ men shōu xiàn jīn ma",
+      "category": "Numbers",
+      "generated_at": "2026-12-19T01:10:52.300553"
+    },
+    {
+      "english": "Is this seat taken?",
+      "chinese": "这位置有人吗？",
+      "transliteration": "Zhè wèi zhì yǒu rén ma",
+      "category": "Numbers",
+      "generated_at": "2026-12-19T01:10:52.300568"
+    },
+    {
+      "english": "I’ll take the small one.",
+      "chinese": "我要这个小的。",
+      "transliteration": "Wǒ yào zhè ge xiǎo de",
+      "category": "Numbers",
+      "generated_at": "2026-12-19T01:10:52.300571"
     }
   ],
-  "last_updated": "2026-12-18T15:45:21.659947"
+  "last_updated": "2026-12-19T01:10:52.300573"
 }
