@@ -10849,7 +10849,28 @@
       "transliteration": "Wǒ yào zhè ge xiǎo de",
       "category": "Numbers",
       "generated_at": "2026-12-19T01:10:52.300571"
+    },
+    {
+      "english": "Let’s sort out the schedule now.",
+      "chinese": "我们现在把时间定一下。",
+      "transliteration": "Wǒmen xiànzài bǎ shíjiān dìng yíxià.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-19T09:06:22.261647"
+    },
+    {
+      "english": "We can finalize it this afternoon.",
+      "chinese": "我们下午再把事情敲定。",
+      "transliteration": "Wǒmen xiàwǔ zài bǎ shìqing qiāodìng.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-19T09:06:22.261660"
+    },
+    {
+      "english": "First, let’s decide the meeting point.",
+      "chinese": "先把见面地点定下来。",
+      "transliteration": "Xiān bǎ jiànmiàn dìdiǎn dìng xiàlái.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-19T09:06:22.261662"
     }
   ],
-  "last_updated": "2026-12-19T01:10:52.300573"
+  "last_updated": "2026-12-19T09:06:22.261664"
 }
