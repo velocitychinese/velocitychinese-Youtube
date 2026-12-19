@@ -10870,7 +10870,28 @@
       "transliteration": "Xiān bǎ jiànmiàn dìdiǎn dìng xiàlái.",
       "category": "Making Plans",
       "generated_at": "2026-12-19T09:06:22.261662"
+    },
+    {
+      "english": "Turn left at the next corner, please.",
+      "chinese": "请在下个路口往左转。",
+      "transliteration": "Qǐng zài xià gè lùkǒu wǎng zuǒ zhuǎn",
+      "category": "Directions",
+      "generated_at": "2026-12-19T14:58:48.483321"
+    },
+    {
+      "english": "At the light, go straight through.",
+      "chinese": "到了红绿灯，直走就行。",
+      "transliteration": "Dào le hóng lǜ dēng, zhí zǒu jiù xíng",
+      "category": "Directions",
+      "generated_at": "2026-12-19T14:58:48.483332"
+    },
+    {
+      "english": "Keep walking, don’t turn yet.",
+      "chinese": "先别转，继续往前走。",
+      "transliteration": "Xiān bié zhuǎn, jì xù wǎng qián zǒu",
+      "category": "Directions",
+      "generated_at": "2026-12-19T14:58:48.483334"
     }
   ],
-  "last_updated": "2026-12-19T09:06:22.261664"
+  "last_updated": "2026-12-19T14:58:48.483336"
 }
