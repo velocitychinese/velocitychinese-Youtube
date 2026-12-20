@@ -10933,7 +10933,28 @@
       "transliteration": "Xiān bǎ lán yá guān diào, zài kāi yí xià.",
       "category": "Technology",
       "generated_at": "2026-12-20T09:16:39.766598"
+    },
+    {
+      "english": "你今天有空吗,聊聊",
+      "chinese": "你今天有空吗,聊聊",
+      "transliteration": "Nǐ jīntiān yǒu kòng ma, liáo liáo",
+      "category": "Dating",
+      "generated_at": "2026-12-20T15:14:35.195509"
+    },
+    {
+      "english": "我对你挺有感觉的,可以吗",
+      "chinese": "我对你挺有感觉的,可以吗",
+      "transliteration": "Wǒ duì nǐ tǐng yǒu gǎnjué de, kěyǐ ma",
+      "category": "Dating",
+      "generated_at": "2026-12-20T15:14:35.195529"
+    },
+    {
+      "english": "我们改天约个饭吧,行吗",
+      "chinese": "我们改天约个饭吧,行吗",
+      "transliteration": "Wǒmen gǎitiān yuē gè fàn ba, xíng ma",
+      "category": "Dating",
+      "generated_at": "2026-12-20T15:14:35.195531"
     }
   ],
-  "last_updated": "2026-12-20T09:16:39.766600"
+  "last_updated": "2026-12-20T15:14:35.195533"
 }
