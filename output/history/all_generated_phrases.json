@@ -10891,7 +10891,28 @@
       "transliteration": "Xiān bié zhuǎn, jì xù wǎng qián zǒu",
       "category": "Directions",
       "generated_at": "2026-12-19T14:58:48.483334"
+    },
+    {
+      "english": "Your Chinese sounds really natural.",
+      "chinese": "你说的中文很自然。",
+      "transliteration": "Nǐ shuō de zhōngwén hěn zìrán.",
+      "category": "Compliments",
+      "generated_at": "2026-12-20T00:44:06.682744"
+    },
+    {
+      "english": "Nice work, you handled that well.",
+      "chinese": "干得不错，你处理得很好。",
+      "transliteration": "Gàn de búcuò, nǐ chǔlǐ de hěn hǎo.",
+      "category": "Compliments",
+      "generated_at": "2026-12-20T00:44:06.682755"
+    },
+    {
+      "english": "Good thinking, that makes sense.",
+      "chinese": "想得真不错，挺有道理。",
+      "transliteration": "Xiǎng de zhēn búcuò, tǐng yǒu dàolǐ.",
+      "category": "Compliments",
+      "generated_at": "2026-12-20T00:44:06.682756"
     }
   ],
-  "last_updated": "2026-12-19T14:58:48.483336"
+  "last_updated": "2026-12-20T00:44:06.682758"
 }
