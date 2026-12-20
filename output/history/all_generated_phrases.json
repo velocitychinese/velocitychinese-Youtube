@@ -10912,7 +10912,28 @@
       "transliteration": "Xiǎng de zhēn búcuò, tǐng yǒu dàolǐ.",
       "category": "Compliments",
       "generated_at": "2026-12-20T00:44:06.682756"
+    },
+    {
+      "english": "This new update feels different.",
+      "chinese": "这个新更新好像不一样了。",
+      "transliteration": "Zhè ge xīn gēngxīn hǎo xiàng bù yí yàng le.",
+      "category": "Technology",
+      "generated_at": "2026-12-20T09:16:39.766586"
+    },
+    {
+      "english": "The Wi‑Fi is acting up again, sorry.",
+      "chinese": "Wi‑Fi 又抽风了，真抱歉。",
+      "transliteration": "W i ‑ F i yòu chōu fēng le, zhēn bǎo qiàn.",
+      "category": "Technology",
+      "generated_at": "2026-12-20T09:16:39.766596"
+    },
+    {
+      "english": "Try turning Bluetooth off, then on.",
+      "chinese": "先把蓝牙关掉，再开一下。",
+      "transliteration": "Xiān bǎ lán yá guān diào, zài kāi yí xià.",
+      "category": "Technology",
+      "generated_at": "2026-12-20T09:16:39.766598"
     }
   ],
-  "last_updated": "2026-12-20T00:44:06.682758"
+  "last_updated": "2026-12-20T09:16:39.766600"
 }
