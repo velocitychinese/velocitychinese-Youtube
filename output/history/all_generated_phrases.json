@@ -10954,7 +10954,28 @@
       "transliteration": "Wǒmen gǎitiān yuē gè fàn ba, xíng ma",
       "category": "Dating",
       "generated_at": "2026-12-20T15:14:35.195531"
+    },
+    {
+      "english": "What pastries go best with coffee?",
+      "chinese": "咖啡配什么甜点比较好？",
+      "transliteration": "Kā fēi pèi shén me tián diǎn bǐ jiào hǎo",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-21T01:06:02.409170"
+    },
+    {
+      "english": "Do you have oat milk today?",
+      "chinese": "你们今天有燕麦奶吗？",
+      "transliteration": "Nǐ men jīn tiān yǒu yàn mài nǎi ma",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-21T01:06:02.409181"
+    },
+    {
+      "english": "Can I try a medium size?",
+      "chinese": "我想要中杯的，可以吗？",
+      "transliteration": "Wǒ xiǎng yào zhōng bēi de kě yǐ ma",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-21T01:06:02.409182"
     }
   ],
-  "last_updated": "2026-12-20T15:14:35.195533"
+  "last_updated": "2026-12-21T01:06:02.409183"
 }
