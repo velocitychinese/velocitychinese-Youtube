@@ -10996,7 +10996,28 @@
       "transliteration": "Nà fèn wǒ yào le, xiè xie",
       "category": "Restaurant",
       "generated_at": "2026-12-21T10:27:22.444332"
+    },
+    {
+      "english": "Hey, what’s new with you?",
+      "chinese": "嗨，最近你怎么样？",
+      "transliteration": "Hái, zuìjìn nǐ zěnmeyàng?",
+      "category": "Introductions",
+      "generated_at": "2026-12-21T18:54:41.063309"
+    },
+    {
+      "english": "Good to see you again.",
+      "chinese": "又见到你了，真开心。",
+      "transliteration": "Yòu jiàn dào nǐ le, zhēn kāixīn.",
+      "category": "Introductions",
+      "generated_at": "2026-12-21T18:54:41.063325"
+    },
+    {
+      "english": "How have you been lately?",
+      "chinese": "你最近过得还好吗？",
+      "transliteration": "Nǐ zuìjìn guò de hái hǎo ma?",
+      "category": "Introductions",
+      "generated_at": "2026-12-21T18:54:41.063327"
     }
   ],
-  "last_updated": "2026-12-21T10:27:22.444334"
+  "last_updated": "2026-12-21T18:54:41.063330"
 }
