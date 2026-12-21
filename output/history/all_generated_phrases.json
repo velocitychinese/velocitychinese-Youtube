@@ -10975,7 +10975,28 @@
       "transliteration": "Wǒ xiǎng yào zhōng bēi de kě yǐ ma",
       "category": "Coffee Shop",
       "generated_at": "2026-12-21T01:06:02.409182"
+    },
+    {
+      "english": "What’s your most popular dish?",
+      "chinese": "你们最受欢迎的菜是什么？",
+      "transliteration": "Nǐ men zuì shòu huān yíng de cài shì shén me",
+      "category": "Restaurant",
+      "generated_at": "2026-12-21T10:27:22.444314"
+    },
+    {
+      "english": "Do you have spicy food?",
+      "chinese": "你们这儿能吃辣吗？",
+      "transliteration": "Nǐ men zhèr néng chī là ma",
+      "category": "Restaurant",
+      "generated_at": "2026-12-21T10:27:22.444330"
+    },
+    {
+      "english": "I’ll take that, please.",
+      "chinese": "那份我要了，谢谢。",
+      "transliteration": "Nà fèn wǒ yào le, xiè xie",
+      "category": "Restaurant",
+      "generated_at": "2026-12-21T10:27:22.444332"
     }
   ],
-  "last_updated": "2026-12-21T01:06:02.409183"
+  "last_updated": "2026-12-21T10:27:22.444334"
 }
