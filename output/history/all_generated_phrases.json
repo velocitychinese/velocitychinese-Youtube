@@ -11059,7 +11059,28 @@
       "transliteration": "Nǐ chǔlǐ de zhēn búcuò, wǒ fú le.",
       "category": "Emotions",
       "generated_at": "2026-12-22T10:04:43.097208"
+    },
+    {
+      "english": "Let me check the time.",
+      "chinese": "我看看几点了。",
+      "transliteration": "Wǒ kàn kàn jǐ diǎn le",
+      "category": "Time",
+      "generated_at": "2026-12-22T16:44:46.150375"
+    },
+    {
+      "english": "I’ll be right there soon.",
+      "chinese": "我马上就到。",
+      "transliteration": "Wǒ mǎ shàng jiù dào",
+      "category": "Time",
+      "generated_at": "2026-12-22T16:44:46.150386"
+    },
+    {
+      "english": "We should leave before traffic.",
+      "chinese": "趁还不堵车，我们走吧。",
+      "transliteration": "Chèn hái bù dǔ chē，wǒ men zǒu ba",
+      "category": "Time",
+      "generated_at": "2026-12-22T16:44:46.150388"
     }
   ],
-  "last_updated": "2026-12-22T10:04:43.097210"
+  "last_updated": "2026-12-22T16:44:46.150390"
 }
