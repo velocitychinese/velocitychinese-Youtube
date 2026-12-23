@@ -11101,7 +11101,28 @@
       "transliteration": "Zài jiā dǎ pái néng ràng wǒ fàngsōng",
       "category": "Hobbies",
       "generated_at": "2026-12-23T02:07:15.583730"
+    },
+    {
+      "english": "Someone call for help, please.",
+      "chinese": "有人帮忙吗，快点！",
+      "transliteration": "Yǒu rén bāng má ma, kuài diǎn!",
+      "category": "Emergency",
+      "generated_at": "2026-12-23T09:53:57.237830"
+    },
+    {
+      "english": "I’m hurt, call me an ambulance.",
+      "chinese": "我受伤了，叫救护车。",
+      "transliteration": "Wǒ shòu shāng le, jiào jiù hù chē.",
+      "category": "Emergency",
+      "generated_at": "2026-12-23T09:53:57.237842"
+    },
+    {
+      "english": "Please call the police for me.",
+      "chinese": "帮我报警，快！",
+      "transliteration": "Bāng wǒ bào jǐng, kuài!",
+      "category": "Emergency",
+      "generated_at": "2026-12-23T09:53:57.237844"
     }
   ],
-  "last_updated": "2026-12-23T02:07:15.583732"
+  "last_updated": "2026-12-23T09:53:57.237849"
 }
