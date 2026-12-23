@@ -11122,7 +11122,28 @@
       "transliteration": "Bāng wǒ bào jǐng, kuài!",
       "category": "Emergency",
       "generated_at": "2026-12-23T09:53:57.237844"
+    },
+    {
+      "english": "I keep sneezing, nonstop today.",
+      "chinese": "我一直打喷嚏，今天停不下来。",
+      "transliteration": "Wǒ yìzhí dǎ pēn tì，jīn tiān tíng bù xià lái",
+      "category": "Health",
+      "generated_at": "2026-12-23T16:34:37.447687"
+    },
+    {
+      "english": "My nose is really stuffy.",
+      "chinese": "我鼻子堵得厉害。",
+      "transliteration": "Wǒ bí zi dǔ de lì hai",
+      "category": "Health",
+      "generated_at": "2026-12-23T16:34:37.447704"
+    },
+    {
+      "english": "I have a mild fever.",
+      "chinese": "我有点发烧。",
+      "transliteration": "Wǒ yǒu diǎn fā shāo",
+      "category": "Health",
+      "generated_at": "2026-12-23T16:34:37.447706"
     }
   ],
-  "last_updated": "2026-12-23T09:53:57.237849"
+  "last_updated": "2026-12-23T16:34:37.447708"
 }
