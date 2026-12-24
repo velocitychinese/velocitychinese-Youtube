@@ -11164,7 +11164,28 @@
       "transliteration": "Néng yòng wēixìn fùkuǎn ma?",
       "category": "Shopping",
       "generated_at": "2026-12-24T02:24:21.149097"
+    },
+    {
+      "english": "Mom, can I watch TV now?",
+      "chinese": "妈妈，我现在可以看电视吗？",
+      "transliteration": "Māma, wǒ xiànzài kěyǐ kàn diànshì ma?",
+      "category": "Family",
+      "generated_at": "2026-12-24T10:13:20.602920"
+    },
+    {
+      "english": "Dad, where are my keys?",
+      "chinese": "爸爸，我的钥匙呢？",
+      "transliteration": "Bàba, wǒ de yàoshi ne?",
+      "category": "Family",
+      "generated_at": "2026-12-24T10:13:20.602930"
+    },
+    {
+      "english": "Everyone, wash your hands, please.",
+      "chinese": "大家，快去洗手，行吗？",
+      "transliteration": "Dàjiā, kuài qù xǐshǒu, xíng ma?",
+      "category": "Family",
+      "generated_at": "2026-12-24T10:13:20.602932"
     }
   ],
-  "last_updated": "2026-12-24T02:24:21.149099"
+  "last_updated": "2026-12-24T10:13:20.602933"
 }
