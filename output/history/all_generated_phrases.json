@@ -11143,7 +11143,28 @@
       "transliteration": "Wǒ yǒu diǎn fā shāo",
       "category": "Health",
       "generated_at": "2026-12-23T16:34:37.447706"
+    },
+    {
+      "english": "Do you have it in stock?",
+      "chinese": "这个还有货吗？",
+      "transliteration": "Zhè gè hái yǒu huò ma?",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T02:24:21.149080"
+    },
+    {
+      "english": "I’ll take this one.",
+      "chinese": "我就要这个了。",
+      "transliteration": "Wǒ jiù yào zhè gè le.",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T02:24:21.149096"
+    },
+    {
+      "english": "Can I pay by WeChat?",
+      "chinese": "能用微信付款吗？",
+      "transliteration": "Néng yòng wēixìn fùkuǎn ma?",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T02:24:21.149097"
     }
   ],
-  "last_updated": "2026-12-23T16:34:37.447708"
+  "last_updated": "2026-12-24T02:24:21.149099"
 }
