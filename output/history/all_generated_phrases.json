@@ -11185,7 +11185,28 @@
       "transliteration": "Dàjiā, kuài qù xǐshǒu, xíng ma?",
       "category": "Family",
       "generated_at": "2026-12-24T10:13:20.602932"
+    },
+    {
+      "english": "Sorry, I was distracted just now.",
+      "chinese": "对不起，我刚才走神了。",
+      "transliteration": "Duìbuqǐ, wǒ gāngcái zǒushén le.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-24T16:28:05.194866"
+    },
+    {
+      "english": "Sorry, that was my bad.",
+      "chinese": "不好意思，都是我不好。",
+      "transliteration": "Bùhǎoyìsi, dōu shì wǒ bùhǎo.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-24T16:28:05.194879"
+    },
+    {
+      "english": "Sorry, I misunderstood your meaning.",
+      "chinese": "对不起，我会错意了。",
+      "transliteration": "Duìbuqǐ, wǒ huì cuò yì le.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-24T16:28:05.194881"
     }
   ],
-  "last_updated": "2026-12-24T10:13:20.602933"
+  "last_updated": "2026-12-24T16:28:05.194884"
 }
