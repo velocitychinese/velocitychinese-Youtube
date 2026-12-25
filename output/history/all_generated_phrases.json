@@ -11248,7 +11248,28 @@
       "transliteration": "Nǐ jīntiān zǎoshang máng shénme ne?",
       "category": "Small Talk",
       "generated_at": "2026-12-25T10:49:18.306923"
+    },
+    {
+      "english": "Hi, what are you up to?",
+      "chinese": "嗨，你在忙什么呢？",
+      "transliteration": "Hǎi, nǐ zài máng shénme ne?",
+      "category": "Greetings",
+      "generated_at": "2026-12-25T16:32:07.198052"
+    },
+    {
+      "english": "Hello! How's it going lately?",
+      "chinese": "你好，最近怎么样？",
+      "transliteration": "Nǐ hǎo, zuìjìn zěnmeyàng?",
+      "category": "Greetings",
+      "generated_at": "2026-12-25T16:32:07.198064"
+    },
+    {
+      "english": "Hey, did you eat yet?",
+      "chinese": "嘿，你吃了吗？",
+      "transliteration": "Hēi, nǐ chī le ma?",
+      "category": "Greetings",
+      "generated_at": "2026-12-25T16:32:07.198065"
     }
   ],
-  "last_updated": "2026-12-25T10:49:18.306924"
+  "last_updated": "2026-12-25T16:32:07.198067"
 }
