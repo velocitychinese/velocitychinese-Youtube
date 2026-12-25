@@ -11227,7 +11227,28 @@
       "transliteration": "Zǎo cān jǐ diǎn kāi shǐ?",
       "category": "Hotel",
       "generated_at": "2026-12-25T02:23:50.792758"
+    },
+    {
+      "english": "Busy today, or free?",
+      "chinese": "今天忙吗？还是挺闲的？",
+      "transliteration": "Jīntiān máng ma? Háishì tǐng xián de?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-25T10:49:18.306909"
+    },
+    {
+      "english": "How’s work going lately?",
+      "chinese": "最近工作顺吗？",
+      "transliteration": "Zuìjìn gōngzuò shùn ma?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-25T10:49:18.306922"
+    },
+    {
+      "english": "What did you do this morning?",
+      "chinese": "你今天早上忙什么呢？",
+      "transliteration": "Nǐ jīntiān zǎoshang máng shénme ne?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-25T10:49:18.306923"
     }
   ],
-  "last_updated": "2026-12-25T02:23:50.792759"
+  "last_updated": "2026-12-25T10:49:18.306924"
 }
