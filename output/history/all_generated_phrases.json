@@ -11206,7 +11206,28 @@
       "transliteration": "Duìbuqǐ, wǒ huì cuò yì le.",
       "category": "Apologizing",
       "generated_at": "2026-12-24T16:28:05.194881"
+    },
+    {
+      "english": "Can I pay by card, please?",
+      "chinese": "我可以刷卡吗？",
+      "transliteration": "Wǒ kěyǐ shuā kǎ ma?",
+      "category": "Hotel",
+      "generated_at": "2026-12-25T02:23:50.792745"
+    },
+    {
+      "english": "Is breakfast included in the price?",
+      "chinese": "早饭包含在房费里吗？",
+      "transliteration": "Zǎo fàn bāo hán zài fáng fèi lǐ ma?",
+      "category": "Hotel",
+      "generated_at": "2026-12-25T02:23:50.792756"
+    },
+    {
+      "english": "What time is breakfast served?",
+      "chinese": "早餐几点开始？",
+      "transliteration": "Zǎo cān jǐ diǎn kāi shǐ?",
+      "category": "Hotel",
+      "generated_at": "2026-12-25T02:23:50.792758"
     }
   ],
-  "last_updated": "2026-12-24T16:28:05.194884"
+  "last_updated": "2026-12-25T02:23:50.792759"
 }
