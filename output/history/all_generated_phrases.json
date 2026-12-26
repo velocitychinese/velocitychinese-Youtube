@@ -11269,7 +11269,28 @@
       "transliteration": "Hēi, nǐ chī le ma?",
       "category": "Greetings",
       "generated_at": "2026-12-25T16:32:07.198065"
+    },
+    {
+      "english": "Could you share the agenda, please?",
+      "chinese": "你把议程发我一下可以吗？",
+      "transliteration": "Nǐ bǎ yìchéng fā wǒ yíxià kě yǐ ma?",
+      "category": "Business",
+      "generated_at": "2026-12-26T02:12:18.491508"
+    },
+    {
+      "english": "Are we aligned on the deadline?",
+      "chinese": "我们对截止时间一致吗？",
+      "transliteration": "Wǒmen duì jiézhǐ shíjiān yízhì ma?",
+      "category": "Business",
+      "generated_at": "2026-12-26T02:12:18.491521"
+    },
+    {
+      "english": "I need your feedback by noon.",
+      "chinese": "我中午前要你反馈一下。",
+      "transliteration": "Wǒ zhōngwǔ qián yào nǐ fǎkuì yíxià.",
+      "category": "Business",
+      "generated_at": "2026-12-26T02:12:18.491522"
     }
   ],
-  "last_updated": "2026-12-25T16:32:07.198067"
+  "last_updated": "2026-12-26T02:12:18.491524"
 }
