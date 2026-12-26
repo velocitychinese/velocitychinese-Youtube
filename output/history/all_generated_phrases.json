@@ -11290,7 +11290,28 @@
       "transliteration": "Wǒ zhōngwǔ qián yào nǐ fǎkuì yíxià.",
       "category": "Business",
       "generated_at": "2026-12-26T02:12:18.491522"
+    },
+    {
+      "english": "Take me to that hotel, please.",
+      "chinese": "送我去那家酒店吧。",
+      "transliteration": "Sòng wǒ qù nà jiā jiǔdiàn ba.",
+      "category": "Taxi",
+      "generated_at": "2026-12-26T09:50:22.135170"
+    },
+    {
+      "english": "I need to get to the hospital.",
+      "chinese": "我要去医院。",
+      "transliteration": "Wǒ yào qù yīyuàn.",
+      "category": "Taxi",
+      "generated_at": "2026-12-26T09:50:22.135186"
+    },
+    {
+      "english": "Can you drop me near the park?",
+      "chinese": "把我放到公园附近就行。",
+      "transliteration": "Bǎ wǒ fàng dào gōngyuán fùjìn jiù xíng.",
+      "category": "Taxi",
+      "generated_at": "2026-12-26T09:50:22.135188"
     }
   ],
-  "last_updated": "2026-12-26T02:12:18.491524"
+  "last_updated": "2026-12-26T09:50:22.135190"
 }
