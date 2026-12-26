@@ -11311,7 +11311,28 @@
       "transliteration": "Bǎ wǒ fàng dào gōngyuán fùjìn jiù xíng.",
       "category": "Taxi",
       "generated_at": "2026-12-26T09:50:22.135188"
+    },
+    {
+      "english": "How do I get to the airport?",
+      "chinese": "去机场怎么走？",
+      "transliteration": "Qù jīchǎng zěnme zǒu?",
+      "category": "Travel",
+      "generated_at": "2026-12-26T15:41:08.250189"
+    },
+    {
+      "english": "Which exit should I use?",
+      "chinese": "我该从几号口出？",
+      "transliteration": "Wǒ gāi cóng jǐ hào kǒu chū?",
+      "category": "Travel",
+      "generated_at": "2026-12-26T15:41:08.250208"
+    },
+    {
+      "english": "Is there a cheaper option nearby?",
+      "chinese": "附近有没有更便宜的？",
+      "transliteration": "Fùjìn yǒu méiyǒu gèng piányi de?",
+      "category": "Travel",
+      "generated_at": "2026-12-26T15:41:08.250211"
     }
   ],
-  "last_updated": "2026-12-26T09:50:22.135190"
+  "last_updated": "2026-12-26T15:41:08.250214"
 }
