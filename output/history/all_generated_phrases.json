@@ -11353,7 +11353,28 @@
       "transliteration": "Xiǎo xīn diǎn, lù yǒu diǎn jié bīng",
       "category": "Weather",
       "generated_at": "2026-12-27T01:22:33.454344"
+    },
+    {
+      "english": "Where’s the teacher today?",
+      "chinese": "老师今天在哪儿？",
+      "transliteration": "Lǎo shī jīn tiān zài nǎ er",
+      "category": "School",
+      "generated_at": "2026-12-27T10:10:29.339400"
+    },
+    {
+      "english": "I brought my workbook today.",
+      "chinese": "我今天带了练习册。",
+      "transliteration": "Wǒ jīn tiān dài le liàn xí cè",
+      "category": "School",
+      "generated_at": "2026-12-27T10:10:29.339412"
+    },
+    {
+      "english": "Can we start earlier today?",
+      "chinese": "今天能早点开始吗？",
+      "transliteration": "Jīn tiān néng zǎo diǎn kāi shǐ ma",
+      "category": "School",
+      "generated_at": "2026-12-27T10:10:29.339413"
     }
   ],
-  "last_updated": "2026-12-27T01:22:33.454347"
+  "last_updated": "2026-12-27T10:10:29.339415"
 }
