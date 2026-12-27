@@ -11332,7 +11332,28 @@
       "transliteration": "Fùjìn yǒu méiyǒu gèng piányi de?",
       "category": "Travel",
       "generated_at": "2026-12-26T15:41:08.250211"
+    },
+    {
+      "english": "I think it will drizzle later.",
+      "chinese": "我觉得一会儿会毛毛雨。",
+      "transliteration": "Wǒ juéde yī huìr huì máo máo yǔ",
+      "category": "Weather",
+      "generated_at": "2026-12-27T01:22:33.454327"
+    },
+    {
+      "english": "The sky is getting darker.",
+      "chinese": "天色越来越暗了。",
+      "transliteration": "Tiān sè yuè lái yuè àn le",
+      "category": "Weather",
+      "generated_at": "2026-12-27T01:22:33.454343"
+    },
+    {
+      "english": "Be careful, the road is icy.",
+      "chinese": "小心点，路有点结冰。",
+      "transliteration": "Xiǎo xīn diǎn, lù yǒu diǎn jié bīng",
+      "category": "Weather",
+      "generated_at": "2026-12-27T01:22:33.454344"
     }
   ],
-  "last_updated": "2026-12-26T15:41:08.250214"
+  "last_updated": "2026-12-27T01:22:33.454347"
 }
