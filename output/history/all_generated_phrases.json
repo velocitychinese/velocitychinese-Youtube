@@ -11416,7 +11416,28 @@
       "transliteration": "Shí jiān wǒ lái dìng, dì diǎn nǐ xuǎn.",
       "category": "Making Plans",
       "generated_at": "2026-12-28T02:01:10.727310"
+    },
+    {
+      "english": "One, please, the blue one.",
+      "chinese": "给我一个蓝色的。",
+      "transliteration": "Gěi wǒ yí gè lán sè de",
+      "category": "Numbers",
+      "generated_at": "2026-12-28T11:18:07.720268"
+    },
+    {
+      "english": "I’ll take two, please.",
+      "chinese": "我要两份，谢谢。",
+      "transliteration": "Wǒ yào liǎng fèn, xièxie",
+      "category": "Numbers",
+      "generated_at": "2026-12-28T11:18:07.720279"
+    },
+    {
+      "english": "Can I get three more?",
+      "chinese": "还能再来三个吗？",
+      "transliteration": "Hái néng zài lái sān gè ma",
+      "category": "Numbers",
+      "generated_at": "2026-12-28T11:18:07.720280"
     }
   ],
-  "last_updated": "2026-12-28T02:01:10.727312"
+  "last_updated": "2026-12-28T11:18:07.720282"
 }
