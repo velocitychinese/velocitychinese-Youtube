@@ -11437,7 +11437,28 @@
       "transliteration": "Hái néng zài lái sān gè ma",
       "category": "Numbers",
       "generated_at": "2026-12-28T11:18:07.720280"
+    },
+    {
+      "english": "Can I get a window seat, please?",
+      "chinese": "我想要靠窗的座位，可以吗？",
+      "transliteration": "Wǒ xiǎng yào kào chuāng de zuòwèi, kě yǐ ma?",
+      "category": "Airport",
+      "generated_at": "2026-12-28T19:59:59.518408"
+    },
+    {
+      "english": "Is there a faster lane for security?",
+      "chinese": "安检这边有快一点的吗？",
+      "transliteration": "ān jiǎn zhè biān yǒu kuài yì diǎn de ma?",
+      "category": "Airport",
+      "generated_at": "2026-12-28T19:59:59.518423"
+    },
+    {
+      "english": "Do I need to take my laptop out?",
+      "chinese": "笔记本要拿出来吗？",
+      "transliteration": "Bǐ jì běn yào ná chū lái ma?",
+      "category": "Airport",
+      "generated_at": "2026-12-28T19:59:59.518426"
     }
   ],
-  "last_updated": "2026-12-28T11:18:07.720282"
+  "last_updated": "2026-12-28T19:59:59.518428"
 }
