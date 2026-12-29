@@ -11479,7 +11479,28 @@
       "transliteration": "Wèi dào bié tài xián le",
       "category": "Food",
       "generated_at": "2026-12-29T04:12:05.420022"
+    },
+    {
+      "english": "Go forward until the main road.",
+      "chinese": "往前走，直到主路口。",
+      "transliteration": "Wǎng qián zǒu, zhì dào zhǔ lù kǒu",
+      "category": "Directions",
+      "generated_at": "2026-12-29T10:51:07.368311"
+    },
+    {
+      "english": "Turn right at the big street.",
+      "chinese": "到大路口，右转。",
+      "transliteration": "Dào dà lù kǒu, yòu zhuǎn",
+      "category": "Directions",
+      "generated_at": "2026-12-29T10:51:07.368322"
+    },
+    {
+      "english": "After the crosswalk, go left.",
+      "chinese": "过斑马线，左拐。",
+      "transliteration": "Guò bān mǎ xiàn, zuǒ guǎi",
+      "category": "Directions",
+      "generated_at": "2026-12-29T10:51:07.368324"
     }
   ],
-  "last_updated": "2026-12-29T04:12:05.420023"
+  "last_updated": "2026-12-29T10:51:07.368326"
 }
