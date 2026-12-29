@@ -11500,7 +11500,28 @@
       "transliteration": "Guò bān mǎ xiàn, zuǒ guǎi",
       "category": "Directions",
       "generated_at": "2026-12-29T10:51:07.368324"
+    },
+    {
+      "english": "Can you check my account status?",
+      "chinese": "你能帮我查下账号状态吗？",
+      "transliteration": "Nǐ néng bāng wǒ zhā xià zhànghào zhuàngtài ma?",
+      "category": "Technology",
+      "generated_at": "2026-12-29T17:13:12.335491"
+    },
+    {
+      "english": "I forgot my password again.",
+      "chinese": "我又忘了密码。",
+      "transliteration": "Wǒ yòu wàng le mìmǎ.",
+      "category": "Technology",
+      "generated_at": "2026-12-29T17:13:12.335504"
+    },
+    {
+      "english": "Send me the verification code please.",
+      "chinese": "把验证码发我一下。",
+      "transliteration": "Bǎ yāoqǐng mǎ fā wǒ yí xià.",
+      "category": "Technology",
+      "generated_at": "2026-12-29T17:13:12.335506"
     }
   ],
-  "last_updated": "2026-12-29T10:51:07.368326"
+  "last_updated": "2026-12-29T17:13:12.335508"
 }
