@@ -11563,7 +11563,28 @@
       "transliteration": "Wǒ bú yào miàntiáo le.",
       "category": "Restaurant",
       "generated_at": "2026-12-30T10:39:13.699460"
+    },
+    {
+      "english": "How’s it going with you lately?",
+      "chinese": "你最近怎么样？",
+      "transliteration": "Nǐ zuìjìn zěnme yàng?",
+      "category": "Friends",
+      "generated_at": "2026-12-30T16:59:12.483623"
+    },
+    {
+      "english": "I’m free now, want to chat?",
+      "chinese": "我现在有空，要聊聊吗？",
+      "transliteration": "Wǒ xiànzài yǒu kòng, yào liáo liáo ma?",
+      "category": "Friends",
+      "generated_at": "2026-12-30T16:59:12.483634"
+    },
+    {
+      "english": "Come on, tell me the story.",
+      "chinese": "快说吧，发生什么了？",
+      "transliteration": "Kuài shuō ba, fāshēng shénme le?",
+      "category": "Friends",
+      "generated_at": "2026-12-30T16:59:12.483636"
     }
   ],
-  "last_updated": "2026-12-30T10:39:13.699462"
+  "last_updated": "2026-12-30T16:59:12.483638"
 }
