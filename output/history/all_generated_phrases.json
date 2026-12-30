@@ -11542,7 +11542,28 @@
       "transliteration": "Nǐ de huídá tài zhǔn le.",
       "category": "Compliments",
       "generated_at": "2026-12-30T02:36:14.067337"
+    },
+    {
+      "english": "I'd like to try your dumplings.",
+      "chinese": "我想尝尝你们的饺子。",
+      "transliteration": "Wǒ xiǎng cháng cháng nǐmen de jiǎozi.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-30T10:39:13.699444"
+    },
+    {
+      "english": "Could I get a bowl of rice?",
+      "chinese": "我能来一碗米饭吗？",
+      "transliteration": "Wǒ néng lái yì wǎn mǐfàn ma?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-30T10:39:13.699458"
+    },
+    {
+      "english": "No noodles for me, thanks.",
+      "chinese": "我不要面条了。",
+      "transliteration": "Wǒ bú yào miàntiáo le.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-30T10:39:13.699460"
     }
   ],
-  "last_updated": "2026-12-30T02:36:14.067339"
+  "last_updated": "2026-12-30T10:39:13.699462"
 }
