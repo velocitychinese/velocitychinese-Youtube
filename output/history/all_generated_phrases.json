@@ -11605,7 +11605,28 @@
       "transliteration": "Néng bāng wǒ zuò rè de ma",
       "category": "Coffee Shop",
       "generated_at": "2026-12-31T02:26:17.906514"
+    },
+    {
+      "english": "Can I get your number, please?",
+      "chinese": "我可以要你的号码吗？",
+      "transliteration": "Wǒ kěyǐ yào nǐ de hàomǎ ma",
+      "category": "Dating",
+      "generated_at": "2026-12-31T10:43:17.630789"
+    },
+    {
+      "english": "What are you doing this weekend?",
+      "chinese": "你这周末有安排吗？",
+      "transliteration": "Nǐ zhè zhōumò yǒu ānpái ma",
+      "category": "Dating",
+      "generated_at": "2026-12-31T10:43:17.630806"
+    },
+    {
+      "english": "I’d love to meet up after work.",
+      "chinese": "下班后我想约你见面。",
+      "transliteration": "Xiàbān hòu wǒ xiǎng yuē nǐ jiànmiàn",
+      "category": "Dating",
+      "generated_at": "2026-12-31T10:43:17.630808"
     }
   ],
-  "last_updated": "2026-12-31T02:26:17.906516"
+  "last_updated": "2026-12-31T10:43:17.630810"
 }
