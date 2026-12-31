@@ -11584,7 +11584,28 @@
       "transliteration": "Kuài shuō ba, fāshēng shénme le?",
       "category": "Friends",
       "generated_at": "2026-12-30T16:59:12.483636"
+    },
+    {
+      "english": "I want something not too strong.",
+      "chinese": "我想喝点不太浓的。",
+      "transliteration": "Wǒ xiǎng hē diǎn bú tài nóng de",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-31T02:26:17.906489"
+    },
+    {
+      "english": "Is there any seasonal special today?",
+      "chinese": "今天有啥新品吗？",
+      "transliteration": "Jīntiān yǒu shá xīnpǐn ma",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-31T02:26:17.906512"
+    },
+    {
+      "english": "Can I get it warm, please?",
+      "chinese": "能帮我做热的吗？",
+      "transliteration": "Néng bāng wǒ zuò rè de ma",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-31T02:26:17.906514"
     }
   ],
-  "last_updated": "2026-12-30T16:59:12.483638"
+  "last_updated": "2026-12-31T02:26:17.906516"
 }
