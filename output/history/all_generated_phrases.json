@@ -11626,7 +11626,28 @@
       "transliteration": "Xiàbān hòu wǒ xiǎng yuē nǐ jiànmiàn",
       "category": "Dating",
       "generated_at": "2026-12-31T10:43:17.630808"
+    },
+    {
+      "english": "I’ll be back in ten minutes.",
+      "chinese": "我十分钟后回来。",
+      "transliteration": "Wǒ shí fēnzhōng hòu huílái",
+      "category": "Time",
+      "generated_at": "2026-12-31T17:09:38.807189"
+    },
+    {
+      "english": "Dinner starts at seven o’clock.",
+      "chinese": "晚饭七点开始。",
+      "transliteration": "Wǎnfàn qī diǎn kāishǐ",
+      "category": "Time",
+      "generated_at": "2026-12-31T17:09:38.807204"
+    },
+    {
+      "english": "It’s almost noon, let’s grab lunch.",
+      "chinese": "快到中午了，我们去吃点吧。",
+      "transliteration": "Kuài dào zhōngwǔ le, wǒmen qù chī diǎn ba",
+      "category": "Time",
+      "generated_at": "2026-12-31T17:09:38.807207"
     }
   ],
-  "last_updated": "2026-12-31T10:43:17.630810"
+  "last_updated": "2026-12-31T17:09:38.807209"
 }
