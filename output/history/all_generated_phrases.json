@@ -11668,7 +11668,28 @@
       "transliteration": "Wǒ tóu yūn, kěnéng yào yūndǎo",
       "category": "Emergency",
       "generated_at": "2027-01-01T02:37:59.977944"
+    },
+    {
+      "english": "I need to clock in soon.",
+      "chinese": "我得马上打卡。",
+      "transliteration": "Wǒ děi mǎshàng dǎkǎ",
+      "category": "Work",
+      "generated_at": "2027-01-01T10:57:53.685339"
+    },
+    {
+      "english": "Please wait a minute, I’m busy.",
+      "chinese": "等一下，我在忙。",
+      "transliteration": "Děng yíxià, wǒ zài máng",
+      "category": "Work",
+      "generated_at": "2027-01-01T10:57:53.685350"
+    },
+    {
+      "english": "I’ll call you back after lunch.",
+      "chinese": "午饭后我给你回电话。",
+      "transliteration": "Wǔfàn hòu wǒ gěi nǐ huí diànhuà",
+      "category": "Work",
+      "generated_at": "2027-01-01T10:57:53.685352"
     }
   ],
-  "last_updated": "2027-01-01T02:37:59.977946"
+  "last_updated": "2027-01-01T10:57:53.685354"
 }
