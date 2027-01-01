@@ -11689,7 +11689,28 @@
       "transliteration": "Wǔfàn hòu wǒ gěi nǐ huí diànhuà",
       "category": "Work",
       "generated_at": "2027-01-01T10:57:53.685352"
+    },
+    {
+      "english": "I’m so grateful, thank you.",
+      "chinese": "真的谢谢你，太感谢了。",
+      "transliteration": "Zhēn de xiè xie nǐ, tài gǎn xiè le.",
+      "category": "Emotions",
+      "generated_at": "2027-01-01T17:20:28.248268"
+    },
+    {
+      "english": "I’m relieved, finally it's over.",
+      "chinese": "总算结束了，我松口气。",
+      "transliteration": "Zǒng suàn jié shù le, wǒ sōng kǒu qì.",
+      "category": "Emotions",
+      "generated_at": "2027-01-01T17:20:28.248281"
+    },
+    {
+      "english": "You did great, I really admire you.",
+      "chinese": "你做得太好了，我很佩服。",
+      "transliteration": "Nǐ zuò de tài hǎo le, wǒ hěn pèi fú.",
+      "category": "Emotions",
+      "generated_at": "2027-01-01T17:20:28.248282"
     }
   ],
-  "last_updated": "2027-01-01T10:57:53.685354"
+  "last_updated": "2027-01-01T17:20:28.248283"
 }
