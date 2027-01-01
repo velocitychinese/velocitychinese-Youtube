@@ -11647,7 +11647,28 @@
       "transliteration": "Kuài dào zhōngwǔ le, wǒmen qù chī diǎn ba",
       "category": "Time",
       "generated_at": "2026-12-31T17:09:38.807207"
+    },
+    {
+      "english": "Help, something spilled on me!",
+      "chinese": "救命，我被洒到了。",
+      "transliteration": "Jiùmìng, wǒ bèi sǎo dào le",
+      "category": "Emergency",
+      "generated_at": "2027-01-01T02:37:59.977930"
+    },
+    {
+      "english": "I think I’m having a heart problem!",
+      "chinese": "我觉得心脏不舒服。",
+      "transliteration": "Wǒ juéde xīn zàng bù shūfu",
+      "category": "Emergency",
+      "generated_at": "2027-01-01T02:37:59.977941"
+    },
+    {
+      "english": "I feel dizzy, I might faint.",
+      "chinese": "我头晕，可能要晕倒。",
+      "transliteration": "Wǒ tóu yūn, kěnéng yào yūndǎo",
+      "category": "Emergency",
+      "generated_at": "2027-01-01T02:37:59.977944"
     }
   ],
-  "last_updated": "2026-12-31T17:09:38.807209"
+  "last_updated": "2027-01-01T02:37:59.977946"
 }
