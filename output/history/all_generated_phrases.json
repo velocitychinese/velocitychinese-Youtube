@@ -11752,7 +11752,28 @@
       "transliteration": "Wǎnshàng wǒ pào pào chá, tǐng fàngsōng de",
       "category": "Hobbies",
       "generated_at": "2027-01-02T10:15:26.333164"
+    },
+    {
+      "english": "Good to see you again, really.",
+      "chinese": "见到你真不容易。",
+      "transliteration": "Jiàn dào nǐ zhēn bù róngyì",
+      "category": "Introductions",
+      "generated_at": "2027-01-02T16:14:09.119545"
+    },
+    {
+      "english": "What’s your plan for today?",
+      "chinese": "你今天打算干嘛？",
+      "transliteration": "Nǐ jīntiān dǎsuàn gàn ma",
+      "category": "Introductions",
+      "generated_at": "2027-01-02T16:14:09.119561"
+    },
+    {
+      "english": "Long time no talk, how’s it?",
+      "chinese": "好久不聊了，怎么样？",
+      "transliteration": "Hǎo jiǔ bù liáo le, zěnmeyàng",
+      "category": "Introductions",
+      "generated_at": "2027-01-02T16:14:09.119563"
     }
   ],
-  "last_updated": "2027-01-02T10:15:26.333166"
+  "last_updated": "2027-01-02T16:14:09.119564"
 }
