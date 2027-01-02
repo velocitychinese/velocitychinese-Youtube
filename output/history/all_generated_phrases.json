@@ -11731,7 +11731,28 @@
       "transliteration": "Dàjiā, kuài lái chīfàn.",
       "category": "Family",
       "generated_at": "2027-01-02T02:36:26.126183"
+    },
+    {
+      "english": "I keep a small plant on my desk.",
+      "chinese": "我在桌上养一盆小绿植。",
+      "transliteration": "Wǒ zài zhuō shàng yǎng yì pén xiǎo lǜ zhí",
+      "category": "Hobbies",
+      "generated_at": "2027-01-02T10:15:26.333150"
+    },
+    {
+      "english": "On weekdays, I like sketching in a notebook.",
+      "chinese": "平时我会在本子上随手画画。",
+      "transliteration": "Píngshí wǒ huì zài běnzi shàng suíshǒu huàhuà",
+      "category": "Hobbies",
+      "generated_at": "2027-01-02T10:15:26.333163"
+    },
+    {
+      "english": "I enjoy brewing tea in the evening.",
+      "chinese": "晚上我泡泡茶，挺放松的。",
+      "transliteration": "Wǎnshàng wǒ pào pào chá, tǐng fàngsōng de",
+      "category": "Hobbies",
+      "generated_at": "2027-01-02T10:15:26.333164"
     }
   ],
-  "last_updated": "2027-01-02T02:36:26.126185"
+  "last_updated": "2027-01-02T10:15:26.333166"
 }
