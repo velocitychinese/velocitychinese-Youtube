@@ -11710,7 +11710,28 @@
       "transliteration": "Nǐ zuò de tài hǎo le, wǒ hěn pèi fú.",
       "category": "Emotions",
       "generated_at": "2027-01-01T17:20:28.248282"
+    },
+    {
+      "english": "Mom, I need help with homework.",
+      "chinese": "妈妈，我作业不会做。",
+      "transliteration": "Māma, wǒ zuòyè bù huì zuò.",
+      "category": "Family",
+      "generated_at": "2027-01-02T02:36:26.126165"
+    },
+    {
+      "english": "Dad, can I borrow your bike?",
+      "chinese": "爸爸，我能借你的自行车吗？",
+      "transliteration": "Bàba, wǒ néng jiè nǐ de zìxíngchē ma?",
+      "category": "Family",
+      "generated_at": "2027-01-02T02:36:26.126179"
+    },
+    {
+      "english": "Everyone, come eat, please.",
+      "chinese": "大家，快来吃饭。",
+      "transliteration": "Dàjiā, kuài lái chīfàn.",
+      "category": "Family",
+      "generated_at": "2027-01-02T02:36:26.126183"
     }
   ],
-  "last_updated": "2027-01-01T17:20:28.248283"
+  "last_updated": "2027-01-02T02:36:26.126185"
 }
